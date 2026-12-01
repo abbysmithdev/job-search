@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T02:20:18.237Z",
+ "generatedAt": "2026-12-01T04:16:35.172Z",
  "sources": [
   {
    "id": "duolingo",
@@ -9,7 +9,7 @@
    "url": "https://careers.duolingo.com/",
    "color": "#58A700",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 10
   },
@@ -21,7 +21,7 @@
    "url": "https://www.playlist.com/careers",
    "color": "#0A7EA4",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -34,7 +34,7 @@
    "url": "https://jobs.ashbyhq.com/watershed",
    "color": "#1B5E8C",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -47,7 +47,7 @@
    "color": "#B8860B",
    "fg": "#FFFFFF",
    "note": "Workday feed, untested until the first run",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "error",
    "error": "HTTP 429 from rockymountain.wd1.myworkdayjobs.com",
    "count": 3
@@ -61,7 +61,7 @@
    "color": "#E8590C",
    "fg": "#FFFFFF",
    "note": "Jobs are on separate search pages with no public feed found",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -74,7 +74,7 @@
    "color": "#2B2B2B",
    "fg": "#FFFFFF",
    "note": "No feed found yet. Try scripts/probe.mjs to look for one",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 5
   },
@@ -87,7 +87,7 @@
    "color": "#E85B46",
    "fg": "#FFFFFF",
    "note": "Roles load by script, no feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 3
   },
@@ -100,7 +100,7 @@
    "color": "#111111",
    "fg": "#FFFFFF",
    "note": "No feed found yet",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 29
   },
@@ -113,7 +113,7 @@
    "color": "#C9A100",
    "fg": "#111111",
    "note": "No feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -126,7 +126,7 @@
    "color": "#2E7D32",
    "fg": "#FFFFFF",
    "note": "Phenom careers site with no public feed found. Link only.",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -139,7 +139,7 @@
    "fg": "#FFFFFF",
    "note": "Hiring runs through TriNet Hire. No public feed, and no openings at last check.",
    "url": "https://app.trinethire.com/companies/33617-green-river-data-group-inc/jobs",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -152,7 +152,7 @@
    "color": "#6D4AFF",
    "fg": "#FFFFFF",
    "note": "Tech job board for New York. No public feed, so search it directly",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -165,7 +165,7 @@
    "color": "#D6336C",
    "fg": "#FFFFFF",
    "note": "Startup job board. No public feed, so search it directly",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -178,7 +178,7 @@
    "color": "#2F9E44",
    "fg": "#FFFFFF",
    "note": "Mission-driven tech jobs. No public feed, so search it directly",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "link",
    "count": 0
   },
@@ -190,7 +190,7 @@
    "url": "https://www.sustainablebusiness.com/greendreamjobs/jobs/",
    "color": "#2E7D5B",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -204,7 +204,7 @@
    "color": "#2d3d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -218,7 +218,7 @@
    "color": "#64762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -232,7 +232,7 @@
    "color": "#762d32",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -246,7 +246,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -260,7 +260,7 @@
    "color": "#2d762e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -274,7 +274,7 @@
    "color": "#2d3876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -288,7 +288,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -302,7 +302,7 @@
    "color": "#352d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -316,7 +316,7 @@
    "color": "#2d3576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -330,9 +330,37 @@
    "color": "#2d7650",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
+  },
+  {
+   "id": "pool-ashby-archive",
+   "name": "Archive",
+   "kind": "company",
+   "pool": true,
+   "method": "ashby",
+   "url": "https://jobs.ashbyhq.com/archive",
+   "color": "#76742d",
+   "fg": "#FFFFFF",
+   "note": "Found by company discovery",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
+   "status": "live",
+   "count": 1
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care",
+   "name": "Array Behavioral Care",
+   "kind": "company",
+   "pool": true,
+   "method": "ashby",
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care",
+   "color": "#702d76",
+   "fg": "#FFFFFF",
+   "note": "Found by company discovery",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
+   "status": "live",
+   "count": 22
   },
   {
    "id": "pool-greenhouse-artofproblemsolving",
@@ -344,7 +372,7 @@
    "color": "#762d2e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -358,7 +386,7 @@
    "color": "#762d6e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -372,7 +400,7 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -386,7 +414,7 @@
    "color": "#76332d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 9
   },
@@ -400,7 +428,7 @@
    "color": "#2d7669",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -414,7 +442,7 @@
    "color": "#76382d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -428,7 +456,7 @@
    "color": "#2d3276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
   },
@@ -442,7 +470,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 3
   },
@@ -456,7 +484,7 @@
    "color": "#762d54",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 6
   },
@@ -470,7 +498,7 @@
    "color": "#432d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -484,7 +512,7 @@
    "color": "#766d2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -498,7 +526,7 @@
    "color": "#712d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -512,7 +540,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -526,7 +554,7 @@
    "color": "#2d763e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -540,7 +568,7 @@
    "color": "#762d5b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 6
   },
@@ -554,7 +582,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 28
   },
@@ -568,7 +596,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 5
   },
@@ -582,7 +610,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -596,7 +624,7 @@
    "color": "#3d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 6
   },
@@ -610,7 +638,7 @@
    "color": "#69762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -624,7 +652,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -638,9 +666,23 @@
    "color": "#60762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
+  },
+  {
+   "id": "pool-lever-catalist",
+   "name": "Catalist",
+   "kind": "company",
+   "pool": true,
+   "method": "lever",
+   "url": "https://jobs.lever.co/catalist",
+   "color": "#76552d",
+   "fg": "#FFFFFF",
+   "note": "Found by company discovery",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
+   "status": "live",
+   "count": 0
   },
   {
    "id": "pool-ashby-catchafire",
@@ -652,7 +694,7 @@
    "color": "#2d5976",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -666,7 +708,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 10
   },
@@ -680,7 +722,7 @@
    "color": "#762d60",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -694,7 +736,7 @@
    "color": "#2d7659",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -708,7 +750,7 @@
    "color": "#2d7645",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -722,7 +764,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -736,7 +778,7 @@
    "color": "#5b2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -750,7 +792,7 @@
    "color": "#76712d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -764,7 +806,7 @@
    "color": "#442d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -778,7 +820,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -792,7 +834,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "error",
    "error": "HTTP 404 from api.ashbyhq.com",
    "count": 0
@@ -807,7 +849,7 @@
    "color": "#402d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 3
   },
@@ -821,7 +863,7 @@
    "color": "#2d7638",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -835,7 +877,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -849,7 +891,7 @@
    "color": "#762d3e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -863,7 +905,7 @@
    "color": "#2d764d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
   },
@@ -877,7 +919,7 @@
    "color": "#766f2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -891,7 +933,7 @@
    "color": "#2d7673",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -905,7 +947,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -919,7 +961,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -933,7 +975,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -947,7 +989,7 @@
    "color": "#762d62",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -961,7 +1003,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -975,7 +1017,7 @@
    "color": "#2d4576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -989,7 +1031,7 @@
    "color": "#2d7658",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
   },
@@ -1003,7 +1045,7 @@
    "color": "#342d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1017,7 +1059,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1031,7 +1073,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
   },
@@ -1045,7 +1087,7 @@
    "color": "#2d7644",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1059,7 +1101,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1073,7 +1115,7 @@
    "color": "#3a2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1087,7 +1129,7 @@
    "color": "#2d7664",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1101,7 +1143,7 @@
    "color": "#2d5376",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1115,7 +1157,7 @@
    "color": "#2d6276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 9
   },
@@ -1129,7 +1171,7 @@
    "color": "#38762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1143,7 +1185,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 17
   },
@@ -1157,7 +1199,7 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1171,7 +1213,7 @@
    "color": "#762d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 2
   },
@@ -1185,7 +1227,7 @@
    "color": "#2d3176",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1199,7 +1241,7 @@
    "color": "#2d7671",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1213,7 +1255,7 @@
    "color": "#2e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1227,7 +1269,7 @@
    "color": "#762d44",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1241,7 +1283,7 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 5
   },
@@ -1255,7 +1297,7 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 49
   },
@@ -1269,7 +1311,7 @@
    "color": "#2d764b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1284,7 +1326,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1298,7 +1340,7 @@
    "color": "#55762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 20
   },
@@ -1312,7 +1354,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 8
   },
@@ -1326,7 +1368,7 @@
    "color": "#2d763a",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1340,7 +1382,7 @@
    "color": "#76642d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 3
   },
@@ -1354,7 +1396,7 @@
    "color": "#762d4e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1368,7 +1410,7 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 16
   },
@@ -1382,7 +1424,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 35
   },
@@ -1396,7 +1438,7 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 14
   },
@@ -1410,7 +1452,7 @@
    "color": "#6d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 51
   },
@@ -1424,7 +1466,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -1438,7 +1480,7 @@
    "color": "#76762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 51
   },
@@ -1452,7 +1494,7 @@
    "color": "#76482d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1466,7 +1508,7 @@
    "color": "#58762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 11
   },
@@ -1480,7 +1522,7 @@
    "color": "#552d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1494,7 +1536,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1509,7 +1551,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1523,7 +1565,7 @@
    "color": "#2d6876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1537,7 +1579,7 @@
    "color": "#2d4a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1551,7 +1593,7 @@
    "color": "#76492d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 8
   },
@@ -1565,7 +1607,7 @@
    "color": "#762d4b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1579,7 +1621,7 @@
    "color": "#2d5f76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 1
   },
@@ -1593,7 +1635,7 @@
    "color": "#765b2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 4
   },
@@ -1607,7 +1649,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 9
   },
@@ -1621,7 +1663,7 @@
    "color": "#2d7663",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 0
   },
@@ -1635,7 +1677,7 @@
    "color": "#602d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-01T02:20:18.237Z",
+   "lastChecked": "2026-12-01T04:16:35.172Z",
    "status": "live",
    "count": 14
   }
@@ -2217,12 +2259,12 @@
    "salaryMin": 190000,
    "salaryMax": 210000,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:19.358Z",
    "match": {
     "score": 1,
     "why": "This is a magazine editorial role requiring 10+ years of editing and top-editing experience, a field the candidate's data and engineering background does not cover; no editing or culture-publishing experience is listed.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:19.358Z"
   },
   {
    "id": "nyt-4750343005",
@@ -2277,12 +2319,12 @@
    "salaryMin": 190000,
    "salaryMax": 220000,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:19.394Z",
    "match": {
     "score": 1,
     "why": "This is a senior newsroom graphics director role requiring 10+ years of journalism and editorial leadership, with Illustrator/Figma and front-end skills the candidate lacks; her data and Power BI work is only a partial overlap, far from thi",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:19.394Z"
   },
   {
    "id": "nyt-4750339005",
@@ -3339,6 +3381,383 @@
    }
   },
   {
+   "id": "pool-ashby-archive-377571db-c31e-4d94-bb52-2bb0468c653d",
+   "sourceId": "pool-ashby-archive",
+   "title": "Head of Marketing",
+   "location": "Remote - United States",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/archive/377571db-c31e-4d94-bb52-2bb0468c653d",
+   "postedAt": "2026-11-23T20:36:08.901+00:00",
+   "firstSeen": "2026-11-23T20:36:08.901+00:00",
+   "active": true,
+   "salaryMin": 200000,
+   "salaryMax": 250000,
+   "salarySource": "feed",
+   "match": {
+    "score": 1,
+    "why": "This is a senior B2B marketing leadership role requiring 10+ years in marketing and 5+ leading teams, while the candidate is a data analyst and engineer with no marketing background.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-7ab87778-7592-4a2f-a47b-b844fada4d53",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist - East Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/7ab87778-7592-4a2f-a47b-b844fada4d53",
+   "postedAt": "2026-11-02T14:35:42.286+00:00",
+   "firstSeen": "2026-11-02T14:35:42.286+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist clinical role requiring medical licensure and DEA registration, a different field from the candidate's data analytics and engineering background; she has no clinical credentials.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-00c5a088-2783-4f81-bd8a-af6ba92b2779",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist - West Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/00c5a088-2783-4f81-bd8a-af6ba92b2779",
+   "postedAt": "2026-11-02T14:37:00.053+00:00",
+   "firstSeen": "2026-11-02T14:37:00.053+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role requiring a medical license and clinical practice, which the candidate's data analyst and engineering background does not cover at all.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-7263256c-d237-48ef-bf4a-dcbbf0af03a8",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Teletherapist",
+   "location": "California; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/7263256c-d237-48ef-bf4a-dcbbf0af03a8",
+   "postedAt": "2026-11-02T14:34:06.621+00:00",
+   "firstSeen": "2026-11-02T14:34:06.621+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a licensed teletherapist role in clinical mental health, a different field from the candidate's data, BI, and analytics background, with no overlapping required skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-f08b0505-baff-4dee-a312-dcbb93c4d251",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Medical Director of Inpatient Psychiatry",
+   "location": "Illinois; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/f08b0505-baff-4dee-a312-dcbb93c4d251",
+   "postedAt": "2026-11-09T18:16:42.985+00:00",
+   "firstSeen": "2026-11-09T18:16:42.985+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a psychiatrist medical director role requiring an active Illinois medical license and inpatient psychiatry experience, which the candidate, a data analyst with no clinical or medical credentials, does not have; it's a different fiel",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-b4d50256-9c6c-4f8b-a078-75076a18e7f1",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Join Our Talent Community - Clinical Roles",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/b4d50256-9c6c-4f8b-a078-75076a18e7f1",
+   "postedAt": "2026-11-02T14:34:33.784+00:00",
+   "firstSeen": "2026-11-02T14:34:33.784+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a generic clinical talent-community page for psychiatrists, nurses, and therapists, with no data or analytics role; the candidate's data and BI skills don't apply.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-5f517f67-79fa-4a08-8412-a65d8d5519ec",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Telepsychiatrist",
+   "location": "Tennessee; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/5f517f67-79fa-4a08-8412-a65d8d5519ec",
+   "postedAt": "2026-11-02T14:35:24.395+00:00",
+   "firstSeen": "2026-11-02T14:35:24.395+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "Telepsychiatrist requiring an MD/DO psychiatric license and clinical practice; the candidate is a data analyst and engineer with no clinical or medical background, a different field entirely.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-49cf3a4e-0026-48c1-a1ec-183c7a9063de",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "Virginia; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/49cf3a4e-0026-48c1-a1ec-183c7a9063de",
+   "postedAt": "2026-11-02T14:35:45.796+00:00",
+   "firstSeen": "2026-11-02T14:35:45.796+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist clinical role in a completely different field; the candidate's data, BI, and analytics background has no meaningful overlap with the required medical licensure and patient care.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-de8c2d27-8998-47ae-b4c3-b812b259b106",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "New Jersey; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/de8c2d27-8998-47ae-b4c3-b812b259b106",
+   "postedAt": "2026-11-02T14:35:50.221+00:00",
+   "firstSeen": "2026-11-02T14:35:50.221+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role requiring medical licensure and clinical practice; the candidate is a data analyst and engineer with no clinical or medical background, a completely different field.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-3053c78c-2106-4793-9c54-c25e1589481a",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "California; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/3053c78c-2106-4793-9c54-c25e1589481a",
+   "postedAt": "2026-11-02T14:37:03.342+00:00",
+   "firstSeen": "2026-11-02T14:37:03.342+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role in clinical medicine, a completely different field from the candidate's data analyst and engineering background, with no overlapping required skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-b90417ec-a15c-4c95-a30e-2460762c1cb5",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Bilingual Child & Adolescent Telepsychiatrist",
+   "location": "California; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/b90417ec-a15c-4c95-a30e-2460762c1cb5",
+   "postedAt": "2026-11-02T14:35:14.192+00:00",
+   "firstSeen": "2026-11-02T14:35:14.192+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a child and adolescent psychiatry role requiring an active medical license and Spanish fluency, which is a different field from the candidate's data analytics and engineering background, with no overlap in skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-fe84c9e5-ee1d-4525-9dd9-1959f5829c4c",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "Illinois; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/fe84c9e5-ee1d-4525-9dd9-1959f5829c4c",
+   "postedAt": "2026-11-02T14:37:06.534+00:00",
+   "firstSeen": "2026-11-02T14:37:06.534+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role requiring medical licensure and clinical practice, a different field from the candidate's data analytics and engineering background, with no overlapping skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-18d26356-045f-406e-9d93-b2b8c02141c5",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "Missouri; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/18d26356-045f-406e-9d93-b2b8c02141c5",
+   "postedAt": "2026-11-02T14:37:09.810+00:00",
+   "firstSeen": "2026-11-02T14:37:09.810+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role requiring medical licensure and clinical practice, a different field from the candidate's data analytics and engineering background; she has no clinical credentials and no matching strength applie",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-31070e65-0c0f-4e93-a85c-10d1eff7681a",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Remote Acute Care Psychiatrist",
+   "location": "New York; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/31070e65-0c0f-4e93-a85c-10d1eff7681a",
+   "postedAt": "2026-11-02T14:35:54.435+00:00",
+   "firstSeen": "2026-11-02T14:35:54.435+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist clinical role in medicine, a different field from the candidate's data, BI, and analytics background; no matching strengths apply, and she holds no medical license or psychiatry credentials.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-8b9f9b09-4554-43db-83aa-ec0c4fa2e0ad",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Child & Adolescent Remote Acute Psychiatrist - East Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/8b9f9b09-4554-43db-83aa-ec0c4fa2e0ad",
+   "postedAt": "2026-11-02T14:35:31.854+00:00",
+   "firstSeen": "2026-11-02T14:35:31.854+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified child and adolescent psychiatrist role requiring a medical license and psychiatry training, a completely different field from the candidate's data and BI background; the candidate has no matching strength here.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-66c5cebe-6eba-4d26-9e72-ba3c571a6eb0",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Child & Adolescent Remote Acute Psychiatrist - West Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/66c5cebe-6eba-4d26-9e72-ba3c571a6eb0",
+   "postedAt": "2026-11-02T14:36:53.253+00:00",
+   "firstSeen": "2026-11-02T14:36:53.253+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a child and adolescent psychiatrist role requiring board certification and medical licensure, a different field entirely from data analytics; the candidate's only overlap is general remote-work and EMR-adjacent tech familiarity.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-6e3bac1a-a7af-4efc-9ecd-2a19d2cc9c86",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Overnight Remote Acute Care Psychiatrist - East Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/6e3bac1a-a7af-4efc-9ecd-2a19d2cc9c86",
+   "postedAt": "2026-11-02T14:36:35.597+00:00",
+   "firstSeen": "2026-11-02T14:36:35.597+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role in clinical medicine, a different field entirely from the candidate's data, BI, and analytics background, with no overlap in required skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-c63fcc53-3b55-4447-82c6-a027420ce65e",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Overnight Remote Acute Care Psychiatrist - West Coast",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/c63fcc53-3b55-4447-82c6-a027420ce65e",
+   "postedAt": "2026-11-02T14:37:20.621+00:00",
+   "firstSeen": "2026-11-02T14:37:20.621+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a board-certified psychiatrist role requiring a medical license and clinical practice, a different field from the candidate's data, reporting, and engineering background; no meaningful overlap exists.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-c1a788a4-81d6-4bde-bc3d-aa0e73a3c00a",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Teletherapist",
+   "location": "Alaska; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/c1a788a4-81d6-4bde-bc3d-aa0e73a3c00a",
+   "postedAt": "2026-11-02T21:08:45.207+00:00",
+   "firstSeen": "2026-11-02T21:08:45.207+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a licensed teletherapy clinical role requiring an LMFT, LPC, LCSW, or LMSW license, which the candidate lacks; no data, analytics, or engineering overlap exists.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-80d386d4-ff6c-4392-961e-ce2b855f6a7e",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Child & Adolescent Telepsychiatrist",
+   "location": "Missouri; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/80d386d4-ff6c-4392-961e-ce2b855f6a7e",
+   "postedAt": "2026-11-02T14:34:41.660+00:00",
+   "firstSeen": "2026-11-02T14:34:41.660+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a child and adolescent psychiatry role requiring a medical license, board certification and clinical practice, a completely different field from the candidate's data and analytics background, with no matching strength.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-f4ea7c86-c8dc-43c9-ae65-19958ceb46c9",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "100% Remote Telepsychiatrist",
+   "location": "Michigan; Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/f4ea7c86-c8dc-43c9-ae65-19958ceb46c9",
+   "postedAt": "2026-11-09T18:28:06.191+00:00",
+   "firstSeen": "2026-11-09T18:28:06.191+00:00",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a psychiatrist telehealth role requiring an MD/DO and Michigan medical license; the candidate is a data analyst with no clinical or medical background, a different field entirely.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-25961085-3e73-4dad-87b8-18bde439eb6a",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Automation Software Engineer",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/25961085-3e73-4dad-87b8-18bde439eb6a",
+   "postedAt": "2026-11-23T17:55:52.782+00:00",
+   "firstSeen": "2026-11-23T17:55:52.782+00:00",
+   "active": true,
+   "salaryMin": 104000,
+   "salaryMax": 127000,
+   "salarySource": "description",
+   "match": {
+    "score": 3,
+    "why": "Strong match on business-facing REST API integrations and AI-assisted internal tools, but the posting stresses software engineering rigor, and Git/CI/CD, Microsoft Graph/Entra, and Python depth are unstated or only working-level. The postin",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-ashby-array-behavioral-care-0ee20844-76fd-4241-9dd4-ce82aae020f6",
+   "sourceId": "pool-ashby-array-behavioral-care",
+   "title": "Informatics Analyst",
+   "location": "Nationwide Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/array-behavioral-care/0ee20844-76fd-4241-9dd4-ce82aae020f6",
+   "postedAt": "2026-11-23T17:41:09.544+00:00",
+   "firstSeen": "2026-11-23T17:41:09.544+00:00",
+   "active": true,
+   "salaryMin": 100000,
+   "salaryMax": 140000,
+   "salarySource": "description",
+   "match": {
+    "score": 2,
+    "why": "Strong healthcare IT background and reporting skills, but the role requires proven Epic workflow design and configuration, which the profile doesn't show, and the posting's focus is clinical informatics rather than data analysis.",
+    "p": "2f29e710"
+   }
+  },
+  {
    "id": "pool-ashby-astera-6fa7a859-2bdd-4d29-aad0-0004c9caee2d",
    "sourceId": "pool-ashby-astera",
    "title": "Senior Product Engineer, Discourse Graphs",
@@ -4213,12 +4632,12 @@
    "salaryMin": 149000,
    "salaryMax": 234000,
    "salarySource": "description",
-   "salaryCheckedAt": "2026-12-01T02:20:25.170Z",
    "match": {
     "score": 1,
     "why": "This is a visual and product design role requiring 8+ years of product design and a staff-level portfolio, while the candidate is a data analyst and engineer with no design background or design portfolio.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.170Z"
   },
   {
    "id": "pool-greenhouse-braze-8354053",
@@ -4332,12 +4751,12 @@
    "postedAt": "2026-11-30T16:35:16-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:25.165Z",
    "match": {
     "score": 3,
     "why": "Strong SQL and Power BI dashboard experience on Snowflake matches well. The biggest gap is no stated HR analytics background and no Workday or Greenhouse experience, and Looker isn't listed.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.165Z"
   },
   {
    "id": "pool-greenhouse-braze-8399184",
@@ -4769,12 +5188,12 @@
    "postedAt": "2026-11-30T15:33:34-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:25.373Z",
    "match": {
     "score": 1,
     "why": "This is a commission-based outbound medtech sales role with no data, analytics, or engineering work; the candidate's only overlap is healthcare-adjacent tech experience, and she has no sales track record.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.373Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8219894003",
@@ -4786,12 +5205,12 @@
    "postedAt": "2026-11-30T15:33:36-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:25.373Z",
    "match": {
     "score": 1,
     "why": "This is a quota-driven outbound sales role with no data, analytics, or engineering duties; her only overlap is healthcare tech exposure and the communication skills it lists, against a sales-only profile.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.373Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8214280003",
@@ -4803,12 +5222,12 @@
    "postedAt": "2026-11-30T15:33:32-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:25.375Z",
    "match": {
     "score": 1,
     "why": "This is a full-cycle medtech sales role with prospecting, closing and travel, far from the candidate's data analyst and engineering background; her only overlap is healthcare-adjacent work, and she has no sales experience.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.375Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8214070003",
@@ -4939,12 +5358,12 @@
    "postedAt": "2026-11-30T13:32:38-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:25.649Z",
    "match": {
     "score": 1,
     "why": "This is an executive industrial-manufacturing client role requiring 15+ years in electrical/industrial sectors and strategy consulting, while the candidate is a data analyst with about 4 years in tech and no manufacturing background.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:25.649Z"
   },
   {
    "id": "pool-greenhouse-celonis-8215145003",
@@ -5064,23 +5483,6 @@
    "salaryCheckedAt": "2026-11-25T21:45:44.155Z"
   },
   {
-   "id": "pool-greenhouse-celonis-8201393003",
-   "sourceId": "pool-greenhouse-celonis",
-   "title": "Senior Value Engineer (Pharma) - AI & Process Optimization",
-   "location": "Remote, Finland",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8201393003?gh_jid=8201393003",
-   "postedAt": "2026-11-11T09:51:35-05:00",
-   "firstSeen": "2026-11-11T19:39:44.965Z",
-   "active": true,
-   "match": {
-    "score": 2,
-    "why": "Strong Oracle and Power BI background and AI tooling experience, but the role needs 5+ years in pre-sales or consulting, pharma and finance/supply chain domain depth, and Denmark or Finland eligibility, none of which the profile shows.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-11-25T21:45:44.181Z"
-  },
-  {
    "id": "pool-greenhouse-celonis-8201403003",
    "sourceId": "pool-greenhouse-celonis",
    "title": "Senior Value Engineer (Pharma) - AI & Process Optimization",
@@ -5096,6 +5498,23 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-11-25T21:45:44.184Z"
+  },
+  {
+   "id": "pool-greenhouse-celonis-8201393003",
+   "sourceId": "pool-greenhouse-celonis",
+   "title": "Senior Value Engineer (Pharma) - AI & Process Optimization",
+   "location": "Remote, Finland",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8201393003?gh_jid=8201393003",
+   "postedAt": "2026-11-11T09:51:35-05:00",
+   "firstSeen": "2026-11-11T19:39:44.965Z",
+   "active": true,
+   "match": {
+    "score": 2,
+    "why": "Strong Oracle and Power BI background and AI tooling experience, but the role needs 5+ years in pre-sales or consulting, pharma and finance/supply chain domain depth, and Denmark or Finland eligibility, none of which the profile shows.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-11-25T21:45:44.181Z"
   },
   {
    "id": "pool-greenhouse-celonis-8202446003",
@@ -5729,12 +6148,12 @@
    "salaryMin": 90000,
    "salaryMax": 115000,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:28.318Z",
    "match": {
     "score": 2,
     "why": "Strong overlap in BI reporting, SQL and combining system data, but the role needs 2–4 years of FP&A or corporate finance, accounting fundamentals and a quantitative degree, which the candidate lacks.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:28.318Z"
   },
   {
    "id": "pool-greenhouse-energyhub-8945276002",
@@ -6832,12 +7251,12 @@
    "salaryMin": 75600,
    "salaryMax": 127800,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:28.857Z",
    "match": {
     "score": 1,
     "why": "This is a B2B federal sales role requiring prospecting, closing and quota ownership; the candidate is a data analyst and engineer with no sales experience, a fundamentally different field.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:28.857Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8936715002",
@@ -7052,12 +7471,12 @@
    "salaryMin": 104800,
    "salaryMax": 176400,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:28.881Z",
    "match": {
     "score": 2,
     "why": "Her BI, reporting, and AI-tool experience partly overlaps with the role's analytics and AI asks, but she has no stated Deal Desk, CPQ, Salesforce, or Zuora experience, which are core requirements.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:28.881Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8927560002",
@@ -8404,12 +8823,12 @@
    "postedAt": "2026-11-30T15:14:13-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:29.290Z",
    "match": {
     "score": 2,
     "why": "Her cross-functional reporting, KPI dashboards, and stakeholder work overlap with the role. The biggest gap is seniority: this VP role asks for 6+ years of enterprise planning, OKR ownership, and board-level communication, which she lacks.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:29.290Z"
   },
   {
    "id": "pool-greenhouse-life360-8960604002",
@@ -9883,12 +10302,12 @@
    "salaryMin": 74594,
    "salaryMax": 95000,
    "salarySource": "description",
-   "salaryCheckedAt": "2026-12-01T02:20:30.486Z",
    "match": {
     "score": 1,
     "why": "This is a licensed clinical behavioral health role requiring Spanish fluency and an LCSW/LMFT-type license in TX or FL. The candidate's data and IT background does not match any of these requirements.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.486Z"
   },
   {
    "id": "pool-greenhouse-oscar-8335679",
@@ -10562,12 +10981,12 @@
    "postedAt": "2026-11-30T12:00:04-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:30.514Z",
    "match": {
     "score": 1,
     "why": "Matches only the bonus point of building dashboards for operational teams; the role is a senior product design position needing 6+ years of UX and design-system portfolio work, which the candidate lacks.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.514Z"
   },
   {
    "id": "pool-greenhouse-oscar-8382174",
@@ -10893,12 +11312,12 @@
    "salaryMin": 85000,
    "salaryMax": 100000,
    "salarySource": "description",
-   "salaryCheckedAt": "2026-12-01T02:20:30.657Z",
    "match": {
     "score": 1,
     "why": "This is an organizational development and people-leadership role in HR-adjacent work, a different field from her data, BI, and engineering background; her only overlap is AI tooling and some change or enablement experience, with no org desi",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.657Z"
   },
   {
    "id": "pool-greenhouse-renttherunway-8411135",
@@ -11236,12 +11655,12 @@
    "salaryMin": 198050,
    "salaryMax": 233000,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-01T02:20:30.763Z",
    "match": {
     "score": 2,
     "why": "Her Python, REST API, and explaining-to-non-technical-stakeholders experience partly overlap, but this is a field sales role needing hardware, CAN bus, and TOLA residency, which she lacks.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.763Z"
   },
   {
    "id": "pool-greenhouse-samsara-8329357",
@@ -11944,26 +12363,6 @@
    "salaryCheckedAt": "2026-11-27T21:23:25.560Z"
   },
   {
-   "id": "pool-greenhouse-samsara-8393540",
-   "sourceId": "pool-greenhouse-samsara",
-   "title": "Supply Chain Program Manager",
-   "location": "Remote - US; USA",
-   "remote": true,
-   "url": "https://www.samsara.com/company/careers/roles/8393540?gh_jid=8393540",
-   "postedAt": "2026-11-23T16:25:26-05:00",
-   "firstSeen": "2026-11-23T23:58:03.462Z",
-   "active": true,
-   "salaryMin": 111563,
-   "salaryMax": 168750,
-   "salarySource": "feed",
-   "match": {
-    "score": 2,
-    "why": "Her Power BI dashboards and AI workflow automation match the posting's automation goals, but she has no supply chain, NPI, hardware, or sourcing experience, which are core requirements.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-01T02:20:30.762Z"
-  },
-  {
    "id": "pool-greenhouse-samsara-8327792",
    "sourceId": "pool-greenhouse-samsara",
    "title": "Supply Chain Program Manager",
@@ -11982,6 +12381,26 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-11-26T21:38:58.322Z"
+  },
+  {
+   "id": "pool-greenhouse-samsara-8393540",
+   "sourceId": "pool-greenhouse-samsara",
+   "title": "Supply Chain Program Manager",
+   "location": "Remote - US; USA",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8393540?gh_jid=8393540",
+   "postedAt": "2026-11-23T16:25:26-05:00",
+   "firstSeen": "2026-11-23T23:58:03.462Z",
+   "active": true,
+   "salaryMin": 111563,
+   "salaryMax": 168750,
+   "salarySource": "feed",
+   "match": {
+    "score": 2,
+    "why": "Her Power BI dashboards and AI workflow automation match the posting's automation goals, but she has no supply chain, NPI, hardware, or sourcing experience, which are core requirements.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.762Z"
   },
   {
    "id": "pool-greenhouse-samsara-8354253",
@@ -12429,12 +12848,12 @@
    "postedAt": "2026-11-30T14:02:32-05:00",
    "firstSeen": "2026-12-01T02:20:18.237Z",
    "active": true,
-   "salaryCheckedAt": "2026-12-01T02:20:30.955Z",
    "match": {
     "score": 1,
     "why": "This is a hospitality food-and-beverage purchasing role, a different field from the candidate's data analyst and engineering background; the only overlap is vendor and cost work, with no data or analytics requirements.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-01T02:20:30.955Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5045164101",
