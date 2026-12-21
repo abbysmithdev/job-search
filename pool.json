@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T10:58:53.955Z",
+ "updatedAt": "2026-12-21T21:50:58.459Z",
  "entries": [
   {
    "name": "100Kin10",
@@ -46,7 +46,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "2u",
    "decided": "override",
@@ -814,11 +814,14 @@
   {
    "name": "Amp Robotics",
    "key": "amprobotics",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Analyst Institute",
@@ -1358,11 +1361,18 @@
   {
    "name": "Base Power",
    "key": "basepower",
-   "status": "pending",
+   "status": "unsure",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "method": "ashby",
+   "slug": "base-power",
+   "boardName": "",
+   "jobCount": 213,
+   "reason": "Company is named in 1 of 8 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Bay Area Air Quality Management District",
@@ -1573,7 +1583,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "day1academies",
    "decided": "override",
@@ -2081,11 +2091,18 @@
   {
    "name": "Building Decarbonization Coalition",
    "key": "buildingdecarbonizationcoalition",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "method": "greenhouse",
+   "slug": "buildingdecarbonizationcoalition",
+   "boardName": "Building Decarbonization Coalition",
+   "jobCount": 1,
+   "reason": "Board name matches exactly (\"Building Decarbonization Coalition\")",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Bulletin of the Atomic Scientists",
@@ -2730,6 +2747,15 @@
    "resolver": 2
   },
   {
+   "name": "Ceres",
+   "key": "ceres",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
+  },
+  {
    "name": "Chan Zuckerberg Biohub",
    "key": "chanzuckerbergbiohub",
    "status": "notfound",
@@ -3098,11 +3124,23 @@
   {
    "name": "City of Burbank",
    "key": "cityofburbank",
+   "status": "notfound",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
+  },
+  {
+   "name": "City of Charlotte",
+   "key": "cityofcharlotte",
    "status": "pending",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "City of Cincinnati",
@@ -3201,6 +3239,15 @@
    "resolver": 2
   },
   {
+   "name": "City of High Point",
+   "key": "cityofhighpoint",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
+  },
+  {
    "name": "City of Kenosha",
    "key": "cityofkenosha",
    "status": "notfound",
@@ -3263,11 +3310,14 @@
   {
    "name": "City of Norfolk, VA",
    "key": "cityofnorfolkva",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "City of Philadelphia",
@@ -3868,11 +3918,14 @@
   {
    "name": "Coleridge",
    "key": "coleridge",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Collective Health",
@@ -3892,11 +3945,14 @@
   {
    "name": "College Station",
    "key": "collegestation",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Color of Change",
@@ -4225,11 +4281,18 @@
   {
    "name": "Corbalt",
    "key": "corbalt",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "method": "lever",
+   "slug": "corbalt",
+   "boardName": "",
+   "jobCount": null,
+   "reason": "Company is named in 3 of 3 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Cortico",
@@ -4246,11 +4309,14 @@
   {
    "name": "Coteach",
    "key": "coteach",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Council on Foreign Relations",
@@ -5148,7 +5214,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Boards exist but did not look like this company: greenhouse/education (\"Learning Commons\")",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5160,17 +5226,20 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
    "name": "El Cajon, CA",
    "key": "elcajonca",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-01T04:13:06.206Z"
+   "firstFound": "2026-12-01T04:13:06.206Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Election Systems & Software (ES&S)",
@@ -5181,7 +5250,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5193,7 +5262,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5205,7 +5274,7 @@
    ],
    "firstFound": "2026-11-02T22:27:54.865Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5217,7 +5286,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5229,7 +5298,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5241,7 +5310,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5269,7 +5338,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5281,7 +5350,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5293,17 +5362,24 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
    "name": "Emerson Collective",
    "key": "emersoncollective",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-12-15T10:58:53.955Z"
+   "firstFound": "2026-12-15T10:58:53.955Z",
+   "method": "lever",
+   "slug": "emersoncollective",
+   "boardName": "",
+   "jobCount": null,
+   "reason": "Company is named in 8 of 8 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Emily's List",
@@ -5330,7 +5406,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5342,7 +5418,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5354,7 +5430,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5366,7 +5442,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5378,7 +5454,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5422,7 +5498,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5434,7 +5510,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5446,7 +5522,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5458,7 +5534,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5486,7 +5562,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5498,7 +5574,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5510,7 +5586,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5522,7 +5598,7 @@
    ],
    "firstFound": "2026-11-02T22:27:54.865Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5534,7 +5610,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5556,11 +5632,14 @@
   {
    "name": "Escondido",
    "key": "escondido",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-11-16T23:01:25.498Z"
+   "firstFound": "2026-11-16T23:01:25.498Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Eskwelabs",
@@ -5571,7 +5650,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5583,7 +5662,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5595,7 +5674,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5639,7 +5718,7 @@
    ],
    "firstFound": "2026-11-02T22:27:54.865Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5651,7 +5730,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5663,7 +5742,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5675,7 +5754,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5687,7 +5766,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5699,7 +5778,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5711,7 +5790,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5738,7 +5817,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5750,7 +5829,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "lever",
    "slug": "exygy",
    "decided": "override",
@@ -5765,7 +5844,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5777,7 +5856,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5789,7 +5868,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5801,7 +5880,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5829,7 +5908,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Boards exist but did not look like this company: ashby/fathom",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5841,7 +5920,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5853,7 +5932,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5865,7 +5944,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5877,7 +5956,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5889,7 +5968,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5901,7 +5980,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5913,7 +5992,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5925,7 +6004,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5937,7 +6016,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5949,7 +6028,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-11-16T23:01:25.498Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "resolver": 2
   },
   {
@@ -5961,25 +6040,41 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-10-26T23:23:03.151Z"
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "First Book",
    "key": "firstbook",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "First Look Media",
    "key": "firstlookmedia",
+   "status": "notfound",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
+  },
+  {
+   "name": "firsthand",
+   "key": "firsthand",
    "status": "pending",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "Flatiron Health",
@@ -6014,130 +6109,194 @@
   {
    "name": "Floodbase",
    "key": "floodbase",
-   "status": "pending",
-   "sources": [
-    "Tech Jobs for Good"
-   ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
-  },
-  {
-   "name": "Florida Rights Restoration Coalition",
-   "key": "floridarightsrestorationcoalition",
-   "status": "pending",
-   "sources": [
-    "Tech Jobs for Good"
-   ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
-  },
-  {
-   "name": "Fluxx",
-   "key": "fluxx",
-   "status": "pending",
-   "sources": [
-    "Tech Jobs for Good"
-   ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
-  },
-  {
-   "name": "Focus Consulting",
-   "key": "focusconsulting",
    "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "No board found on Greenhouse, Ashby or Lever",
-   "lastTried": "2026-10-26T23:23:03.151Z"
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
+  },
+  {
+   "name": "Florida Rights Restoration Coalition",
+   "key": "floridarightsrestorationcoalition",
+   "status": "notfound",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
+  },
+  {
+   "name": "Fluxx",
+   "key": "fluxx",
+   "status": "matched",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "method": "greenhouse",
+   "slug": "fluxx",
+   "boardName": "Fluxx",
+   "jobCount": 0,
+   "reason": "Board name matches exactly (\"Fluxx\")",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
+  },
+  {
+   "name": "Focus Consulting",
+   "key": "focusconsulting",
+   "status": "unsure",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "Company is named in 1 of 5 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "method": "ashby",
+   "slug": "focus",
+   "boardName": "",
+   "jobCount": 5,
+   "resolver": 2
   },
   {
    "name": "Food and Water Watch",
    "key": "foodandwaterwatch",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Ford Foundation",
    "key": "fordfoundation",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Forerunner",
    "key": "forerunner",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "method": "ashby",
+   "slug": "forerunner",
+   "boardName": "",
+   "jobCount": 8,
+   "reason": "Company is named in 8 of 8 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Form Energy",
    "key": "formenergy",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "method": "ashby",
+   "slug": "formenergy",
+   "boardName": "",
+   "jobCount": 170,
+   "reason": "Company is named in 8 of 8 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Fortify Health",
    "key": "fortifyhealth",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Forum for the Future",
    "key": "forumforthefuture",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Forum One",
    "key": "forumone",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "method": "ashby",
+   "slug": "forum-one",
+   "boardName": "",
+   "jobCount": 1,
+   "reason": "Company is named in 1 of 1 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Forus",
    "key": "forus",
-   "status": "pending",
+   "status": "matched",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "method": "ashby",
+   "slug": "forus",
+   "boardName": "",
+   "jobCount": 54,
+   "reason": "Company is named in 8 of 8 sampled postings",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "ForUsAll",
    "key": "forusall",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Foster America",
    "key": "fosteramerica",
-   "status": "pending",
+   "status": "notfound",
    "sources": [
     "Tech Jobs for Good"
    ],
-   "firstFound": "2026-10-26T23:23:03.151Z"
+   "firstFound": "2026-10-26T23:23:03.151Z",
+   "reason": "No board found on Greenhouse, Ashby or Lever",
+   "lastTried": "2026-12-21T21:50:58.459Z",
+   "resolver": 2
   },
   {
    "name": "Foundation for California Community Colleges",
@@ -6599,7 +6758,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "glossgenius",
    "decided": "override",
@@ -7012,6 +7171,15 @@
     "Tech Jobs for Good"
    ],
    "firstFound": "2026-10-26T23:23:03.151Z"
+  },
+  {
+   "name": "Head-Royce School",
+   "key": "headroyceschool",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "Headspace Health",
@@ -7428,6 +7596,15 @@
     "Tech Jobs for Good"
    ],
    "firstFound": "2026-10-26T23:23:03.151Z"
+  },
+  {
+   "name": "iNaturalist",
+   "key": "inaturalist",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "Indigo",
@@ -8732,6 +8909,15 @@
    "firstFound": "2026-10-26T23:23:03.151Z"
   },
   {
+   "name": "National Association of State Workforce Agencies",
+   "key": "nationalassociationofstateworkforceagencies",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
+  },
+  {
    "name": "National Audubon Society",
    "key": "nationalaudubonsociety",
    "status": "pending",
@@ -9394,7 +9580,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "oscar",
    "decided": "override",
@@ -10915,7 +11101,7 @@
    ],
    "firstFound": "2026-10-22T17:32:09.774Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "sohohouseco",
    "decided": "override",
@@ -11048,7 +11234,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "greenhouse",
    "slug": "springhealth66",
    "decided": "override",
@@ -11272,7 +11458,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "lever",
    "slug": "goswift",
    "decided": "override",
@@ -11921,6 +12107,15 @@
    "firstFound": "2026-10-26T23:23:03.151Z"
   },
   {
+   "name": "The Maritime Aquarium at Norwalk",
+   "key": "maritimeaquariumatnorwalk",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
+  },
+  {
    "name": "The Marshall Project",
    "key": "marshallproject",
    "status": "pending",
@@ -12093,7 +12288,7 @@
    ],
    "firstFound": "2026-10-26T23:23:03.151Z",
    "reason": "Pinned in pool-overrides.json",
-   "lastTried": "2026-12-15T10:58:53.955Z",
+   "lastTried": "2026-12-21T21:50:58.459Z",
    "method": "lever",
    "slug": "thetrevorproject",
    "decided": "override",
@@ -12143,6 +12338,15 @@
     "Tech Jobs for Good"
    ],
    "firstFound": "2026-11-02T22:27:54.865Z"
+  },
+  {
+   "name": "The Workers Lab",
+   "key": "workerslab",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "Theory and Principle",
@@ -13305,6 +13509,15 @@
     "Tech Jobs for Good"
    ],
    "firstFound": "2026-10-26T23:23:03.151Z"
+  },
+  {
+   "name": "XQ Institute",
+   "key": "xqinstitute",
+   "status": "pending",
+   "sources": [
+    "Tech Jobs for Good"
+   ],
+   "firstFound": "2026-12-21T21:50:58.459Z"
   },
   {
    "name": "Y Analytics",
