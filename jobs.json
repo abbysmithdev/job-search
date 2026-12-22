@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T21:52:59.928Z",
+ "generatedAt": "2026-12-22T19:24:05.221Z",
  "sources": [
   {
    "id": "duolingo",
@@ -9,7 +9,7 @@
    "url": "https://careers.duolingo.com/",
    "color": "#58A700",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 8
   },
@@ -21,7 +21,7 @@
    "url": "https://www.playlist.com/careers",
    "color": "#0A7EA4",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -34,7 +34,7 @@
    "url": "https://jobs.ashbyhq.com/watershed",
    "color": "#1B5E8C",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -47,7 +47,7 @@
    "color": "#B8860B",
    "fg": "#FFFFFF",
    "note": "Workday feed, untested until the first run",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 429 from rockymountain.wd1.myworkdayjobs.com",
    "count": 2
@@ -61,7 +61,7 @@
    "color": "#E8590C",
    "fg": "#FFFFFF",
    "note": "Jobs are on separate search pages with no public feed found",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -74,7 +74,7 @@
    "color": "#2B2B2B",
    "fg": "#FFFFFF",
    "note": "No feed found yet. Try scripts/probe.mjs to look for one",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -87,7 +87,7 @@
    "color": "#E85B46",
    "fg": "#FFFFFF",
    "note": "Roles load by script, no feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -100,7 +100,7 @@
    "color": "#111111",
    "fg": "#FFFFFF",
    "note": "No feed found yet",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 34
   },
@@ -113,7 +113,7 @@
    "color": "#C9A100",
    "fg": "#111111",
    "note": "No feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -126,7 +126,7 @@
    "color": "#2E7D32",
    "fg": "#FFFFFF",
    "note": "Phenom careers site with no public feed found. Link only.",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -139,7 +139,7 @@
    "fg": "#FFFFFF",
    "note": "Hiring runs through TriNet Hire. No public feed, and no openings at last check.",
    "url": "https://app.trinethire.com/companies/33617-green-river-data-group-inc/jobs",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -152,7 +152,7 @@
    "color": "#6D4AFF",
    "fg": "#FFFFFF",
    "note": "Tech job board for New York. No public feed, so search it directly",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -165,7 +165,7 @@
    "color": "#D6336C",
    "fg": "#FFFFFF",
    "note": "Startup job board. No public feed, so search it directly",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -178,7 +178,7 @@
    "color": "#2F9E44",
    "fg": "#FFFFFF",
    "note": "Mission-driven tech jobs. No public feed, so search it directly",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "link",
    "count": 0
   },
@@ -190,7 +190,7 @@
    "url": "https://www.sustainablebusiness.com/greendreamjobs/jobs/",
    "color": "#2E7D5B",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -204,9 +204,9 @@
    "color": "#2d3d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 1
+   "count": 2
   },
   {
    "id": "pool-ashby-aclima",
@@ -218,7 +218,7 @@
    "color": "#64762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -232,7 +232,7 @@
    "color": "#762d32",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -246,7 +246,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -260,7 +260,7 @@
    "color": "#2d762e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 17
   },
@@ -274,7 +274,7 @@
    "color": "#2d3876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -288,7 +288,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -302,7 +302,7 @@
    "color": "#352d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 4
   },
@@ -316,7 +316,7 @@
    "color": "#2d3576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -330,7 +330,7 @@
    "color": "#2d7650",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 5
   },
@@ -344,7 +344,7 @@
    "color": "#76742d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -358,7 +358,7 @@
    "color": "#702d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 20
   },
@@ -372,7 +372,7 @@
    "color": "#762d2e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -386,7 +386,7 @@
    "color": "#762d6e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -400,7 +400,7 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -414,7 +414,7 @@
    "color": "#76332d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 4
   },
@@ -428,7 +428,7 @@
    "color": "#2d7669",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -442,7 +442,7 @@
    "color": "#76382d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -456,7 +456,7 @@
    "color": "#2d3276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 4
   },
@@ -470,7 +470,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -484,7 +484,7 @@
    "color": "#762d54",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 5
   },
@@ -498,7 +498,7 @@
    "color": "#432d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -512,7 +512,7 @@
    "color": "#766d2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -526,7 +526,7 @@
    "color": "#712d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -540,7 +540,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -554,7 +554,7 @@
    "color": "#2d763e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -568,7 +568,7 @@
    "color": "#762d5b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 7
   },
@@ -582,7 +582,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 18
   },
@@ -596,7 +596,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 9
   },
@@ -610,7 +610,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -624,7 +624,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -638,7 +638,7 @@
    "color": "#3d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 7
   },
@@ -652,7 +652,7 @@
    "color": "#69762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -666,7 +666,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -680,7 +680,7 @@
    "color": "#2d763e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -694,7 +694,7 @@
    "color": "#60762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -708,7 +708,7 @@
    "color": "#76552d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -722,7 +722,7 @@
    "color": "#2d5976",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -736,7 +736,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 6
   },
@@ -750,7 +750,7 @@
    "color": "#762d60",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -764,7 +764,7 @@
    "color": "#2d7659",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -778,7 +778,7 @@
    "color": "#2d7645",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 5
   },
@@ -792,7 +792,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -806,7 +806,7 @@
    "color": "#5b2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -820,7 +820,7 @@
    "color": "#76712d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -834,7 +834,7 @@
    "color": "#442d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -848,7 +848,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -862,7 +862,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 404 from api.ashbyhq.com",
    "count": 0
@@ -877,7 +877,7 @@
    "color": "#402d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -891,7 +891,7 @@
    "color": "#2d7638",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -905,7 +905,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -919,7 +919,7 @@
    "color": "#762d3e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -933,7 +933,7 @@
    "color": "#2d764d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -947,7 +947,7 @@
    "color": "#766f2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 5
   },
@@ -961,7 +961,7 @@
    "color": "#2d7673",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -975,7 +975,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -989,7 +989,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1003,7 +1003,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -1017,7 +1017,7 @@
    "color": "#2d6276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -1031,7 +1031,7 @@
    "color": "#762d62",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1045,7 +1045,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1059,7 +1059,7 @@
    "color": "#602d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1073,7 +1073,7 @@
    "color": "#2d4576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1087,7 +1087,7 @@
    "color": "#2d7658",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -1101,7 +1101,7 @@
    "color": "#342d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1115,7 +1115,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1129,7 +1129,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1143,7 +1143,7 @@
    "color": "#2d7644",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1157,7 +1157,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -1171,7 +1171,7 @@
    "color": "#3a2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1185,7 +1185,7 @@
    "color": "#2d7664",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1199,7 +1199,7 @@
    "color": "#2d5376",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1213,7 +1213,7 @@
    "color": "#3d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -1227,7 +1227,7 @@
    "color": "#2d6276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 6
   },
@@ -1241,9 +1241,9 @@
    "color": "#38762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 2
+   "count": 1
   },
   {
    "id": "pool-ashby-equip",
@@ -1255,7 +1255,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 7
   },
@@ -1269,7 +1269,7 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1283,7 +1283,7 @@
    "color": "#762d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -1297,7 +1297,7 @@
    "color": "#2d3176",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 1
@@ -1312,7 +1312,7 @@
    "color": "#2d7671",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1326,7 +1326,7 @@
    "color": "#2e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1340,7 +1340,7 @@
    "color": "#762d44",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 1
   },
@@ -1354,9 +1354,9 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 5
+   "count": 6
   },
   {
    "id": "pool-greenhouse-fluxx",
@@ -1368,7 +1368,7 @@
    "color": "#2d5576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1382,7 +1382,7 @@
    "color": "#764f2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1396,7 +1396,7 @@
    "color": "#762d3c",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 3
   },
@@ -1410,7 +1410,7 @@
    "color": "#762d4e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1424,7 +1424,7 @@
    "color": "#2d5f76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 5
   },
@@ -1438,9 +1438,9 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 38
+   "count": 41
   },
   {
    "id": "pool-greenhouse-glossgenius",
@@ -1452,7 +1452,7 @@
    "color": "#2d764b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1467,7 +1467,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1481,7 +1481,7 @@
    "color": "#55762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 14
   },
@@ -1495,7 +1495,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 21
   },
@@ -1509,7 +1509,7 @@
    "color": "#2d763a",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1523,7 +1523,7 @@
    "color": "#76642d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1537,7 +1537,7 @@
    "color": "#762d4e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1551,9 +1551,9 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 20
+   "count": 19
   },
   {
    "id": "pool-lever-lyrahealth",
@@ -1565,9 +1565,9 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 30
+   "count": 34
   },
   {
    "id": "pool-greenhouse-mavenclinic",
@@ -1579,7 +1579,7 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 10
   },
@@ -1593,7 +1593,7 @@
    "color": "#6d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 31
   },
@@ -1607,7 +1607,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 4
   },
@@ -1621,9 +1621,9 @@
    "color": "#76762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 34
+   "count": 36
   },
   {
    "id": "pool-ashby-schoolhouse-world",
@@ -1635,7 +1635,7 @@
    "color": "#76482d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1649,9 +1649,9 @@
    "color": "#58762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 14
+   "count": 15
   },
   {
    "id": "pool-lever-sonatype",
@@ -1663,7 +1663,7 @@
    "color": "#552d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 2
   },
@@ -1677,7 +1677,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1692,7 +1692,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1706,7 +1706,7 @@
    "color": "#2d6876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1720,7 +1720,7 @@
    "color": "#2d4a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1734,7 +1734,7 @@
    "color": "#76492d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 12
   },
@@ -1748,7 +1748,7 @@
    "color": "#762d4b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1762,7 +1762,7 @@
    "color": "#2d5f76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 4
   },
@@ -1776,9 +1776,9 @@
    "color": "#765b2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
-   "count": 5
+   "count": 4
   },
   {
    "id": "pool-greenhouse-via",
@@ -1790,7 +1790,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 9
   },
@@ -1804,7 +1804,7 @@
    "color": "#2d7663",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 0
   },
@@ -1818,7 +1818,7 @@
    "color": "#602d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-21T21:52:59.928Z",
+   "lastChecked": "2026-12-22T19:24:05.221Z",
    "status": "live",
    "count": 19
   }
@@ -2219,7 +2219,7 @@
     "why": "This is a paid social marketing role requiring Meta Ads and ad copy experience the candidate lacks; her strongest overlap is reporting analytics, which the role treats as secondary.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.089Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.408Z"
   },
   {
    "id": "nyt-4761888005",
@@ -2333,7 +2333,7 @@
     "why": "This is a magazine editorial role requiring 10+ years of editing and top-editing experience, a field the candidate's data and engineering background does not cover; no editing or culture-publishing experience is listed.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.076Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.431Z"
   },
   {
    "id": "nyt-4760466005",
@@ -2413,7 +2413,7 @@
     "why": "This is a senior newsroom graphics director role requiring 10+ years of journalism and editorial leadership, with Illustrator/Figma and front-end skills the candidate lacks; her data and Power BI work is only a partial overlap, far from thi",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.121Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.445Z"
   },
   {
    "id": "nyt-4758007005",
@@ -2433,7 +2433,7 @@
     "why": "Her Python and data analysis background matches part of the role, but the posting requires D3, JavaScript/HTML/CSS, Illustrator, a graphics portfolio, and newsroom experience, which she lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.119Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.448Z"
   },
   {
    "id": "nyt-4759164005",
@@ -2493,7 +2493,7 @@
     "why": "The role is front-end engineering (Astro, Svelte, TypeScript, SPA architecture), which the profile doesn't cover; her strengths are SQL, Power BI, and Python data work, with no front-end evidence.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.148Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.444Z"
   },
   {
    "id": "nyt-4758720005",
@@ -2513,7 +2513,7 @@
     "why": "Strong overlap in dashboards, AI tooling, and training, but no legal operations, records management, or legal tech experience, which the 5+ year requirement centers on.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.164Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.511Z"
   },
   {
    "id": "nyt-4762273005",
@@ -2553,7 +2553,7 @@
     "why": "This is a journalism editorial management role requiring 10+ years of newsroom editing and media-industry expertise; the candidate is a data and IT analyst with about 4 years in tech and no newsroom background.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.179Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.540Z"
   },
   {
    "id": "nyt-4763272005",
@@ -2573,7 +2573,7 @@
     "why": "This is a journalism bureau chief role requiring 10+ years in journalism and regional reporting; the candidate's background is in data, IT, and software, with no journalism experience listed.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.160Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.544Z"
   },
   {
    "id": "nyt-4765919005",
@@ -2647,7 +2647,7 @@
     "why": "This is an advertising sales role requiring 4+ years of selling digital ad solutions; the candidate's background is data analytics and engineering with no sales experience, a different field entirely.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.186Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.504Z"
   },
   {
    "id": "nyt-4761395005",
@@ -2727,7 +2727,7 @@
     "why": "Her strength is Python and PowerShell automation, but the role needs mobile test frameworks (XCUITest, Espresso, Appium) and 5+ years of QA automation, which her profile does not show.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:13.232Z"
+   "salaryCheckedAt": "2026-12-22T19:24:06.559Z"
   },
   {
    "id": "nyt-4761488005",
@@ -2926,6 +2926,26 @@
    "match": {
     "score": 1,
     "why": "This is a political organizing and script-writing role requiring substantial voter contact experience and NGP/VAN knowledge; the candidate's data and BI background in tech has no overlap with those core requirements.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-greenhouse-2u-8988453002",
+   "sourceId": "pool-greenhouse-2u",
+   "title": "Partner Marketing Lead, Degree",
+   "location": "US Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/2u/jobs/8988453002",
+   "postedAt": "2026-12-22T13:22:56-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 85000,
+   "salaryMax": 95000,
+   "salarySource": "description",
+   "salaryCheckedAt": "2026-12-22T19:24:07.312Z",
+   "match": {
+    "score": 1,
+    "why": "This is a marketing partnership and account management role; the candidate's data analyst and engineering background matches almost none of the core requirements, and she lacks the 3-5 years of marketing or agency experience asked for.",
     "p": "2f29e710"
    }
   },
@@ -4276,7 +4296,7 @@
     "why": "This is a PR and media relations role requiring 5+ years of gaming PR agency experience (non-negotiable), while the candidate's background is data analytics, BI, and Oracle engineering with no PR experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:16.636Z"
+   "salaryCheckedAt": "2026-12-22T19:24:08.644Z"
   },
   {
    "id": "pool-greenhouse-berlinrosen-8962577002",
@@ -4601,7 +4621,7 @@
     "why": "Her client-facing conversion work and Power BI reporting are a partial overlap, but the role requires owning a revenue quota or NRR target and C-suite account management, which she has not done.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.210Z"
+   "salaryCheckedAt": "2026-12-22T19:24:09.904Z"
   },
   {
    "id": "pool-greenhouse-branch-8227809003",
@@ -4618,7 +4638,7 @@
     "why": "This is a paralegal role requiring 3+ years of paralegal experience and contract law knowledge, a different field from the candidate's data analytics and engineering background, with no paralegal experience listed.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.215Z"
+   "salaryCheckedAt": "2026-12-22T19:24:09.900Z"
   },
   {
    "id": "pool-greenhouse-branch-8225869003",
@@ -4635,7 +4655,7 @@
     "why": "This is a legal role requiring a J.D. and bar membership, which the candidate lacks; her background is in data analytics and engineering, a different field entirely.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.214Z"
+   "salaryCheckedAt": "2026-12-22T19:24:09.905Z"
   },
   {
    "id": "pool-greenhouse-branch-8230267003",
@@ -4793,23 +4813,6 @@
    "salaryCheckedAt": "2026-12-16T05:58:51.021Z"
   },
   {
-   "id": "pool-greenhouse-braze-8442329",
-   "sourceId": "pool-greenhouse-braze",
-   "title": "Email Deliverability Consultant",
-   "location": "Remote - USA",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8442329",
-   "postedAt": "2026-12-03T12:10:19-05:00",
-   "firstSeen": "2026-12-04T20:55:31.379Z",
-   "active": true,
-   "match": {
-    "score": 2,
-    "why": "Strong overlap in reporting, SQL, and customer-facing analysis, but the role needs 2-3 years of email deliverability work (sender reputation, IP warming, blocklists), which the profile doesn't show.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-19T17:09:32.756Z"
-  },
-  {
    "id": "pool-greenhouse-braze-8412168",
    "sourceId": "pool-greenhouse-braze",
    "title": "Email Deliverability Consultant",
@@ -4825,6 +4828,23 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-19T17:09:32.753Z"
+  },
+  {
+   "id": "pool-greenhouse-braze-8442329",
+   "sourceId": "pool-greenhouse-braze",
+   "title": "Email Deliverability Consultant",
+   "location": "Remote - USA",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8442329",
+   "postedAt": "2026-12-03T12:10:19-05:00",
+   "firstSeen": "2026-12-04T20:55:31.379Z",
+   "active": true,
+   "match": {
+    "score": 2,
+    "why": "Strong overlap in reporting, SQL, and customer-facing analysis, but the role needs 2-3 years of email deliverability work (sender reputation, IP warming, blocklists), which the profile doesn't show.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-19T17:09:32.756Z"
   },
   {
    "id": "pool-greenhouse-braze-8289257",
@@ -4861,7 +4881,7 @@
     "why": "This is a visual and product design role requiring 8+ years of product design and a staff-level portfolio, while the candidate is a data analyst and engineer with no design background or design portfolio.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.372Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.034Z"
   },
   {
    "id": "pool-greenhouse-braze-8458612",
@@ -4949,7 +4969,7 @@
     "why": "Senior partner-ecosystem strategy role requiring 10+ years in alliances or channel, a different field from the candidate's data, BI and Oracle engineering background, with no partner-program experience stated.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.374Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.035Z"
   },
   {
    "id": "pool-greenhouse-braze-8400152",
@@ -4966,7 +4986,7 @@
     "why": "Strong SQL and Power BI dashboard experience on Snowflake matches well. The biggest gap is no stated HR analytics background and no Workday or Greenhouse experience, and Looker isn't listed.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.375Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.038Z"
   },
   {
    "id": "pool-greenhouse-braze-8401624",
@@ -4983,7 +5003,7 @@
     "why": "Strong on SQL, Snowflake-adjacent modeling, and Power BI reporting, but the role centers on expert dbt work, senior mentoring, and B2B SaaS GTM domain experience that the profile doesn't show.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.416Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.033Z"
   },
   {
    "id": "pool-greenhouse-braze-8394001",
@@ -5000,7 +5020,7 @@
     "why": "Strong on analytics and training for non-technical stakeholders, but the role centers on customer success and renewals, and the candidate has no account management or CS history.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.411Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.036Z"
   },
   {
    "id": "pool-greenhouse-braze-8374442",
@@ -5285,12 +5305,12 @@
    "salaryMin": 95000,
    "salaryMax": 110000,
    "salarySource": "description",
-   "salaryCheckedAt": "2026-12-21T21:53:03.676Z",
    "match": {
     "score": 2,
     "why": "Strength: dashboards, reporting, and training non-technical stakeholders. Biggest gap: no policy analysis or energy research background, which the core requirements call for, and the role strongly prefers California.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-21T21:53:03.676Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8214322003",
@@ -5347,7 +5367,7 @@
     "why": "This is a commission-based outbound medtech sales role with no data, analytics, or engineering work; the candidate's only overlap is healthcare-adjacent tech experience, and she has no sales track record.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.616Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.614Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8219894003",
@@ -5364,7 +5384,7 @@
     "why": "This is a quota-driven outbound sales role with no data, analytics, or engineering duties; her only overlap is healthcare tech exposure and the communication skills it lists, against a sales-only profile.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.607Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.570Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8214280003",
@@ -5381,7 +5401,7 @@
     "why": "This is a full-cycle medtech sales role with prospecting, closing and travel, far from the candidate's data analyst and engineering background; her only overlap is healthcare-adjacent work, and she has no sales experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.696Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.580Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8214070003",
@@ -5401,7 +5421,7 @@
     "why": "This is a legal contract role requiring in-house contract review and negotiation experience, which the candidate's data and IT background does not cover. Her healthcare data work is only a weak connection.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:17.605Z"
+   "salaryCheckedAt": "2026-12-22T19:24:10.576Z"
   },
   {
    "id": "pool-greenhouse-butterflynetwork-8235756003",
@@ -5515,7 +5535,7 @@
     "why": "This is an executive industrial-manufacturing client role requiring 15+ years in electrical/industrial sectors and strategy consulting, while the candidate is a data analyst with about 4 years in tech and no manufacturing background.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:18.367Z"
+   "salaryCheckedAt": "2026-12-22T19:24:11.141Z"
   },
   {
    "id": "pool-greenhouse-celonis-8204788003",
@@ -5567,15 +5587,15 @@
    "postedAt": "2026-12-07T12:03:36-05:00",
    "firstSeen": "2026-12-08T02:09:52.464Z",
    "active": true,
-   "salaryMin": 183000,
-   "salaryMax": 215000,
+   "salaryMin": 127000,
+   "salaryMax": 149000,
    "salarySource": "feed",
    "match": {
     "score": 1,
     "why": "This is a corporate and policy communications role requiring 8+ years of PR and media relationships, a different field from the candidate's data analytics and engineering background; she has no communications experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:18.345Z"
+   "salaryCheckedAt": "2026-12-22T19:24:11.156Z"
   },
   {
    "id": "pool-greenhouse-celonis-8218055003",
@@ -5715,40 +5735,6 @@
    }
   },
   {
-   "id": "pool-greenhouse-chargepoint-8970029002",
-   "sourceId": "pool-greenhouse-chargepoint",
-   "title": "Metro Field Engineer",
-   "location": "US-CA-Remote",
-   "remote": true,
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
-   "postedAt": "2026-12-02T20:01:59-05:00",
-   "firstSeen": "2026-12-03T15:05:46.597Z",
-   "active": true,
-   "match": {
-    "score": 1,
-    "why": "This is a hands-on EV charger field technician role requiring electrical trade knowledge, onsite repairs, and driving a company vehicle; the candidate's data and software background has no meaningful overlap with it.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-18T17:44:14.311Z"
-  },
-  {
-   "id": "pool-greenhouse-chargepoint-8970048002",
-   "sourceId": "pool-greenhouse-chargepoint",
-   "title": "Metro Field Engineer",
-   "location": "US-CA-Remote",
-   "remote": true,
-   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002",
-   "postedAt": "2026-12-02T20:03:08-05:00",
-   "firstSeen": "2026-12-03T15:05:46.597Z",
-   "active": true,
-   "match": {
-    "score": 1,
-    "why": "Her troubleshooting and customer-communication experience overlaps slightly, but this is hands-on outdoor EV electrical fieldwork with licensing and physical demands she has no background in.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-18T17:44:14.298Z"
-  },
-  {
    "id": "pool-greenhouse-chargepoint-8970042002",
    "sourceId": "pool-greenhouse-chargepoint",
    "title": "Metro Field Engineer",
@@ -5798,6 +5784,40 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-18T17:44:14.308Z"
+  },
+  {
+   "id": "pool-greenhouse-chargepoint-8970029002",
+   "sourceId": "pool-greenhouse-chargepoint",
+   "title": "Metro Field Engineer",
+   "location": "US-CA-Remote",
+   "remote": true,
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970029002",
+   "postedAt": "2026-12-02T20:01:59-05:00",
+   "firstSeen": "2026-12-03T15:05:46.597Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a hands-on EV charger field technician role requiring electrical trade knowledge, onsite repairs, and driving a company vehicle; the candidate's data and software background has no meaningful overlap with it.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-18T17:44:14.311Z"
+  },
+  {
+   "id": "pool-greenhouse-chargepoint-8970048002",
+   "sourceId": "pool-greenhouse-chargepoint",
+   "title": "Metro Field Engineer",
+   "location": "US-CA-Remote",
+   "remote": true,
+   "url": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8970048002",
+   "postedAt": "2026-12-02T20:03:08-05:00",
+   "firstSeen": "2026-12-03T15:05:46.597Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "Her troubleshooting and customer-communication experience overlaps slightly, but this is hands-on outdoor EV electrical fieldwork with licensing and physical demands she has no background in.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-18T17:44:14.298Z"
   },
   {
    "id": "pool-lever-charitywater-09edea56-9a24-4169-85f6-2db852360346",
@@ -5868,7 +5888,7 @@
     "why": "Strong SQL and Power BI skills match, but the role needs statistical modeling, survey research, team management, and sales or proposal experience, which the profile doesn't show.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:20.776Z"
+   "salaryCheckedAt": "2026-12-22T19:24:12.161Z"
   },
   {
    "id": "pool-ashby-classdojo-655951bd-d69b-4158-a882-1c6bcd31d038",
@@ -5981,7 +6001,7 @@
     "why": "This is a product management role requiring 10+ years of PM experience, while the candidate is a data analyst and engineer with about 4-5 years and no PM background; the only overlap is some AI tooling work and data analysis.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:21.019Z"
+   "salaryCheckedAt": "2026-12-22T19:24:12.641Z"
   },
   {
    "id": "pool-greenhouse-collectivehealth-8412241",
@@ -6161,7 +6181,7 @@
     "why": "Strength: Excel working-level skills and structured reporting experience. Biggest gap: this is a capital markets and project finance role, and the candidate has no finance or financial modeling background.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:22.449Z"
+   "salaryCheckedAt": "2026-12-22T19:24:16.787Z"
   },
   {
    "id": "pool-greenhouse-donorschoose-8971709002",
@@ -6273,7 +6293,7 @@
     "why": "Strong overlap in BI reporting, SQL and combining system data, but the role needs 2–4 years of FP&A or corporate finance, accounting fundamentals and a quantitative degree, which the candidate lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:22.835Z"
+   "salaryCheckedAt": "2026-12-22T19:24:17.507Z"
   },
   {
    "id": "pool-greenhouse-energyhub-8985397002",
@@ -6336,23 +6356,6 @@
    "salaryCheckedAt": "2026-12-18T17:44:16.993Z"
   },
   {
-   "id": "pool-greenhouse-enveritas-5498672008",
-   "sourceId": "pool-greenhouse-enveritas",
-   "title": "Junior Data Analyst – Latin America",
-   "location": "Global - Remote Work",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/enveritas/jobs/5498672008",
-   "postedAt": "2026-12-03T22:55:10-05:00",
-   "firstSeen": "2026-12-03T22:55:10-05:00",
-   "active": true,
-   "match": {
-    "score": 2,
-    "why": "Her SQL, Power BI, and analysis background partly match, but the role requires residence in Latin America, fluent Spanish, and field travel, none of which she has, and it has no agriculture background.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-19T17:09:40.422Z"
-  },
-  {
    "id": "pool-greenhouse-enveritas-5512281008",
    "sourceId": "pool-greenhouse-enveritas",
    "title": "Product Manager, Data Platform",
@@ -6368,6 +6371,24 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-18T17:44:17.118Z"
+  },
+  {
+   "id": "pool-greenhouse-enveritas-5498672008",
+   "sourceId": "pool-greenhouse-enveritas",
+   "title": "Junior Data Analyst – Latin America",
+   "location": "Global - Remote Work",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/enveritas/jobs/5498672008",
+   "postedAt": "2026-12-03T22:55:10-05:00",
+   "firstSeen": "2026-12-03T22:55:10-05:00",
+   "active": false,
+   "match": {
+    "score": 2,
+    "why": "Her SQL, Power BI, and analysis background partly match, but the role requires residence in Latin America, fluent Spanish, and field travel, none of which she has, and it has no agriculture background.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-19T17:09:40.422Z",
+   "closedAt": "2026-12-22T19:24:05.221Z"
   },
   {
    "id": "pool-ashby-equip-e0c6657c-ea61-4909-b6c5-9728db985d53",
@@ -6691,7 +6712,7 @@
     "why": "This is a field events marketing role, a different field from the candidate's data analyst and engineering background; her only overlap is light AI tool use and some reporting, and she lacks the required event marketing experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.580Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.232Z"
   },
   {
    "id": "pool-greenhouse-flexport-8414628",
@@ -6709,6 +6730,26 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-17T17:56:52.745Z"
+  },
+  {
+   "id": "pool-greenhouse-flexport-8469319",
+   "sourceId": "pool-greenhouse-flexport",
+   "title": "Manager, Global Operations",
+   "location": "New York City, New York, United States",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8469319",
+   "postedAt": "2026-12-21T17:00:35-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 98000,
+   "salaryMax": 160000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:18.200Z",
+   "match": {
+    "score": 1,
+    "why": "This is a freight operations management role requiring 7+ years in logistics and 3+ years of people management, far from her data, BI and engineering background; the only overlap is light data-analytics experience.",
+    "p": "2f29e710"
+   }
   },
   {
    "id": "pool-greenhouse-flexport-8449035",
@@ -6901,23 +6942,6 @@
    "salaryCheckedAt": "2026-12-17T17:56:52.835Z"
   },
   {
-   "id": "pool-greenhouse-gitlab-8974387002",
-   "sourceId": "pool-greenhouse-gitlab",
-   "title": "Community & Belonging Partner",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
-   "postedAt": "2026-12-18T15:05:03-05:00",
-   "firstSeen": "2026-12-19T17:09:24.720Z",
-   "active": true,
-   "match": {
-    "score": 1,
-    "why": "This is a DIB and people-programs role in HR, a different field from the candidate's data analytics and engineering background, with no matching data or analytics requirements and no DIB or HR experience in her profile.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-19T17:09:41.247Z"
-  },
-  {
    "id": "pool-greenhouse-gitlab-8974434002",
    "sourceId": "pool-greenhouse-gitlab",
    "title": "Community & Belonging Partner",
@@ -6950,6 +6974,23 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-19T17:09:41.147Z"
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8974387002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "Community & Belonging Partner",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974387002",
+   "postedAt": "2026-12-18T15:05:03-05:00",
+   "firstSeen": "2026-12-19T17:09:24.720Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a DIB and people-programs role in HR, a different field from the candidate's data analytics and engineering background, with no matching data or analytics requirements and no DIB or HR experience in her profile.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-19T17:09:41.247Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8968436002",
@@ -7046,26 +7087,6 @@
    "salaryCheckedAt": "2026-12-18T17:44:18.249Z"
   },
   {
-   "id": "pool-greenhouse-gitlab-8950027002",
-   "sourceId": "pool-greenhouse-gitlab",
-   "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-   "location": "Remote, United States",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-   "postedAt": "2026-11-23T13:15:55-05:00",
-   "firstSeen": "2026-11-23T23:58:03.462Z",
-   "active": true,
-   "salaryMin": 115200,
-   "salaryMax": 165000,
-   "salarySource": "feed",
-   "match": {
-    "score": 2,
-    "why": "Strength: Python and PowerShell automation plus AI tooling and documentation experience. Biggest gap: no stated SIEM, incident response, forensics, or GCP/AWS security experience for a 24/7 security role.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-15T10:07:23.649Z"
-  },
-  {
    "id": "pool-greenhouse-gitlab-8950794002",
    "sourceId": "pool-greenhouse-gitlab",
    "title": "Junior Talent Operations Specialist",
@@ -7083,7 +7104,7 @@
     "why": "Strong match on reporting, triage of ticket-style requests, documentation, and training for non-technical users; the biggest gap is no recruiting or applicant tracking system experience, though the posting welcomes transferable operations b",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.736Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.890Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8983737002",
@@ -7103,7 +7124,7 @@
     "why": "This is a quota-carrying enterprise sales role requiring a proven B2B closing track record, which the candidate's data analyst and engineering background does not include; her only overlap is technical familiarity with the product domain.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.730Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.888Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8950024002",
@@ -7123,7 +7144,47 @@
     "why": "This is a B2B federal sales role requiring prospecting, closing and quota ownership; the candidate is a data analyst and engineer with no sales experience, a fundamentally different field.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.765Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.916Z"
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8994171002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "New Business Account Executive - East ",
+   "location": "Remote, United States",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994171002",
+   "postedAt": "2026-12-22T11:50:05-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 68000,
+   "salaryMax": 106000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:18.886Z",
+   "match": {
+    "score": 1,
+    "why": "This is a B2B SaaS quota-carrying sales role requiring a proven new-logo closing record and 15-20+ active deals, which is a different field from the candidate's data analyst and engineering background with no sales experience listed.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8994161002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "New Business Account Executive - West",
+   "location": "Remote, United States",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8994161002",
+   "postedAt": "2026-12-22T11:50:13-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 68000,
+   "salaryMax": 116000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:18.885Z",
+   "match": {
+    "score": 1,
+    "why": "This is a B2B SaaS quota-carrying sales role requiring a proven new-logo closing track record, which is a different field from the candidate's data analyst and engineering background, with no sales experience in her profile.",
+    "p": "2f29e710"
+   }
   },
   {
    "id": "pool-greenhouse-gitlab-8955887002",
@@ -7143,7 +7204,7 @@
     "why": "This is an executive recruiting role, a different field from the candidate's data analyst and BI engineering background, with no overlap in required skills. Her technical work doesn't transfer to searching for senior leaders.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.770Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.976Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8967026002",
@@ -7181,6 +7242,26 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-18T17:44:18.274Z"
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8974523002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "Senior Automation Engineer, IT",
+   "location": "Remote, United States",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+   "postedAt": "2026-12-22T13:13:00-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 104800,
+   "salaryMax": 176400,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:18.948Z",
+   "match": {
+    "score": 2,
+    "why": "Strong match on AI tool building, Python/PowerShell automation, and IT operations, but the role is staff-level with major gaps in ITSM ownership, Okta/SCIM, Zoom/Google/Slack admin, SRE, and SOX/SOC 2.",
+    "p": "2f29e710"
+   }
   },
   {
    "id": "pool-greenhouse-gitlab-8952874002",
@@ -7240,7 +7321,7 @@
     "why": "Strength: some stakeholder communication and documentation experience. Biggest gap: this is an executive assistant role, a different field from the data and BI work in her profile.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.686Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.978Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8945959002",
@@ -7260,7 +7341,7 @@
     "why": "Her BI, reporting, and AI-tool experience partly overlaps with the role's analytics and AI asks, but she has no stated Deal Desk, CPQ, Salesforce, or Zuora experience, which are core requirements.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.720Z"
+   "salaryCheckedAt": "2026-12-22T19:24:18.992Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8980155002",
@@ -7280,7 +7361,7 @@
     "why": "This is a sales and services leadership role needing bookings ownership, team management, and an active Top Secret clearance, which the candidate lacks; her data analytics background is a different field.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.752Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.000Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8979205002",
@@ -7340,7 +7421,7 @@
     "why": "Her strength is cross-functional stakeholder work and documentation, but the role centers on 8+ years of program management, which she lacks, and it is not a data or analytics role.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.765Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.035Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8957653002",
@@ -7417,7 +7498,7 @@
     "why": "Strong overlap in Power BI dashboards for senior stakeholders, recurring report automation, and AI workflows; the biggest gaps are no recruiting or HR-tech background and no enterprise ATS experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.794Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.063Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8987667002",
@@ -7574,7 +7655,7 @@
     "why": "This is a senior security IAM role requiring 8+ years, expert Okta, and Terraform and cloud identity depth; the candidate has none of these and a data/BI background, so it is far outside her experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.802Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.082Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8897559002",
@@ -7594,7 +7675,7 @@
     "why": "This is a quota-carrying enterprise sales role with no data, analytics, or engineering work; the candidate's data and BI skills do not map to any core requirement, and she has no sales track record.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:23.803Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.080Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8976511002",
@@ -7615,6 +7696,47 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-18T17:44:18.341Z"
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8993011002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "Strategic Account Executive - Texas ",
+   "location": "Remote, United States",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8993011002",
+   "postedAt": "2026-12-22T09:36:09-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 114800,
+   "salaryMax": 172200,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:19.094Z",
+   "match": {
+    "score": 1,
+    "why": "This is a Texas enterprise sales role (Account Executive) with no data, analytics, or engineering work; the candidate's Oracle, Power BI, and data conversion skills do not apply, and she has no quota-carrying sales experience.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-greenhouse-gitlab-8950027002",
+   "sourceId": "pool-greenhouse-gitlab",
+   "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
+   "location": "Remote, United States",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
+   "postedAt": "2026-11-23T13:15:55-05:00",
+   "firstSeen": "2026-11-23T23:58:03.462Z",
+   "active": false,
+   "salaryMin": 115200,
+   "salaryMax": 165000,
+   "salarySource": "feed",
+   "match": {
+    "score": 2,
+    "why": "Strength: Python and PowerShell automation plus AI tooling and documentation experience. Biggest gap: no stated SIEM, incident response, forensics, or GCP/AWS security experience for a 24/7 security role.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-15T10:07:23.649Z",
+   "closedAt": "2026-12-22T19:24:05.221Z"
   },
   {
    "id": "pool-greenhouse-gitlab-8976546002",
@@ -8848,7 +8970,7 @@
     "why": "Her AI tooling and Power BI/Snowflake reporting overlap with the role, but it asks for 12+ years in sales strategy and RevOps, and she has about 5 years in tech and no sales strategy background.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.177Z"
+   "salaryCheckedAt": "2026-12-22T19:24:19.695Z"
   },
   {
    "id": "pool-greenhouse-life360-8983674002",
@@ -9048,23 +9170,6 @@
    "salaryCheckedAt": "2026-12-20T17:22:35.608Z"
   },
   {
-   "id": "pool-greenhouse-life360-8969803002",
-   "sourceId": "pool-greenhouse-life360",
-   "title": "Sr. People Workflows Engineer (Contractor)",
-   "location": "Remote, USA",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/life360/jobs/8969803002",
-   "postedAt": "2026-12-03T17:18:01-05:00",
-   "firstSeen": "2026-12-04T20:55:31.379Z",
-   "active": true,
-   "match": {
-    "score": 3,
-    "why": "Strong match on REST API, Python and SQL automation, plus handling PHI/PII under HIPAA. The biggest gap is no People/HR operations or HRIS implementation experience, which the role treats as a strong plus.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-19T17:09:41.885Z"
-  },
-  {
    "id": "pool-greenhouse-life360-8986971002",
    "sourceId": "pool-greenhouse-life360",
    "title": "Staff Software Engineer, Cloud, Direct Revenue (AI Native)",
@@ -9137,6 +9242,24 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-19T17:09:41.895Z"
+  },
+  {
+   "id": "pool-greenhouse-life360-8969803002",
+   "sourceId": "pool-greenhouse-life360",
+   "title": "Sr. People Workflows Engineer (Contractor)",
+   "location": "Remote, USA",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/life360/jobs/8969803002",
+   "postedAt": "2026-12-03T17:18:01-05:00",
+   "firstSeen": "2026-12-04T20:55:31.379Z",
+   "active": false,
+   "match": {
+    "score": 3,
+    "why": "Strong match on REST API, Python and SQL automation, plus handling PHI/PII under HIPAA. The biggest gap is no People/HR operations or HRIS implementation experience, which the role treats as a strong plus.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-19T17:09:41.885Z",
+   "closedAt": "2026-12-22T19:24:05.221Z"
   },
   {
    "id": "pool-greenhouse-life360-8969802002",
@@ -9215,6 +9338,25 @@
    "match": {
     "score": 3,
     "why": "Strong match on healthcare tech, client data conversions, and cross-team coordination; biggest gap is no stated SFTP, PGP, or file-delivery experience, which the role centers on.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-lever-lyrahealth-95a7ff72-0e51-41cb-8601-9b017622c046",
+   "sourceId": "pool-lever-lyrahealth",
+   "title": "Design Operations Manager",
+   "location": "United States",
+   "remote": true,
+   "url": "https://jobs.lever.co/lyrahealth/95a7ff72-0e51-41cb-8601-9b017622c046",
+   "postedAt": "2026-12-22T16:03:52.835Z",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 106000,
+   "salaryMax": 146000,
+   "salarySource": "feed",
+   "match": {
+    "score": 2,
+    "why": "Strong match on building AI-powered internal tools and driving adoption, but the role is design operations, and the candidate has no design ops, WCAG, or design lifecycle experience.",
     "p": "2f29e710"
    }
   },
@@ -9595,6 +9737,22 @@
    }
   },
   {
+   "id": "pool-lever-lyrahealth-97673344-5f1e-4a43-96e6-ec4829821cc8",
+   "sourceId": "pool-lever-lyrahealth",
+   "title": "Neuropsychologist - Contract (1099) - South Carolina",
+   "location": "South Carolina",
+   "remote": true,
+   "url": "https://jobs.lever.co/lyrahealth/97673344-5f1e-4a43-96e6-ec4829821cc8",
+   "postedAt": "2026-12-16T16:35:47.830Z",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a licensed clinical neuropsychologist role requiring a doctorate in psychology and state licensure, which the candidate, a self-taught analyst without a psychology degree, does not have; no meaningful overlap with her data skills.",
+    "p": "2f29e710"
+   }
+  },
+  {
    "id": "pool-lever-lyrahealth-c1f9e18d-82cb-49ec-867d-70d2c35a9adb",
    "sourceId": "pool-lever-lyrahealth",
    "title": "Pediatric Clinical Quality Consultant",
@@ -9709,6 +9867,38 @@
    }
   },
   {
+   "id": "pool-lever-lyrahealth-dae0e5cc-34fe-4127-ba76-003f460044f9",
+   "sourceId": "pool-lever-lyrahealth",
+   "title": "Sr. Product Designer",
+   "location": "United States",
+   "remote": true,
+   "url": "https://jobs.lever.co/lyrahealth/dae0e5cc-34fe-4127-ba76-003f460044f9",
+   "postedAt": "2026-12-22T16:12:30.489Z",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "The title is Sr. Product Designer, a different field from the candidate's data and BI engineering background, and no description is available to judge from.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-lever-lyrahealth-7d70bb21-3083-45c2-ba3a-f60531c6b56f",
+   "sourceId": "pool-lever-lyrahealth",
+   "title": "Testing Psychologist - Contract (1099) - South Carolina",
+   "location": "South Carolina",
+   "remote": true,
+   "url": "https://jobs.lever.co/lyrahealth/7d70bb21-3083-45c2-ba3a-f60531c6b56f",
+   "postedAt": "2026-12-16T16:42:19.128Z",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "match": {
+    "score": 1,
+    "why": "This is a clinical psychology role requiring a doctorate and state licensure, a different field from the candidate's data and analytics background with a BA in Family and Human Services; she has no matching strengths here.",
+    "p": "2f29e710"
+   }
+  },
+  {
    "id": "pool-lever-lyrahealth-acba3c7f-8ffd-4cfe-88e2-239d09eddaa9",
    "sourceId": "pool-lever-lyrahealth",
    "title": "Sr. Financial Analyst",
@@ -9786,7 +9976,7 @@
     "why": "Her healthcare-adjacent work (Oracle Health hospital IT, HIPAA) and analytics strengths match only loosely. The biggest gap is the lack of required strategic partnership or payer account-leadership experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.610Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.263Z"
   },
   {
    "id": "pool-greenhouse-mavenclinic-8981446002",
@@ -9923,7 +10113,7 @@
     "why": "Strong match on data validation, Power BI reporting, recurring automation, and AI tool use, but no Salesforce or sales compensation or deal desk experience, which the role centers on.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.612Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.269Z"
   },
   {
    "id": "pool-greenhouse-mavenclinic-8990966002",
@@ -10144,26 +10334,6 @@
    "salaryCheckedAt": "2026-12-17T17:56:53.909Z"
   },
   {
-   "id": "pool-greenhouse-oscar-8412428",
-   "sourceId": "pool-greenhouse-oscar",
-   "title": "Associate, Payment Integrity",
-   "location": "Remote",
-   "remote": true,
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412428",
-   "postedAt": "2026-11-23T16:17:02-05:00",
-   "firstSeen": "2026-11-23T23:58:03.462Z",
-   "active": true,
-   "salaryMin": 85199,
-   "salaryMax": 111823,
-   "salarySource": "description",
-   "match": {
-    "score": 2,
-    "why": "Strong Oracle SQL and data-validation skills match the role's SQL requirement, but the candidate has no claims processing, coding, or payment integrity experience, and the posting asks for 4+ years.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-15T10:07:24.675Z"
-  },
-  {
    "id": "pool-greenhouse-oscar-8394175",
    "sourceId": "pool-greenhouse-oscar",
    "title": "Associate, Payment Integrity",
@@ -10181,7 +10351,27 @@
     "why": "Strong Oracle SQL and data-conversion skills match the SQL requirement, but she has no claims processing, coding, or reimbursement experience, which the posting requires.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.682Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.435Z"
+  },
+  {
+   "id": "pool-greenhouse-oscar-8412428",
+   "sourceId": "pool-greenhouse-oscar",
+   "title": "Associate, Payment Integrity",
+   "location": "Remote",
+   "remote": true,
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8412428",
+   "postedAt": "2026-11-23T16:17:02-05:00",
+   "firstSeen": "2026-11-23T23:58:03.462Z",
+   "active": true,
+   "salaryMin": 85199,
+   "salaryMax": 111823,
+   "salarySource": "description",
+   "match": {
+    "score": 2,
+    "why": "Strong Oracle SQL and data-validation skills match the role's SQL requirement, but the candidate has no claims processing, coding, or payment integrity experience, and the posting asks for 4+ years.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-22T19:24:20.496Z"
   },
   {
    "id": "pool-greenhouse-oscar-8447030",
@@ -10201,7 +10391,7 @@
     "why": "Her post-migration validation and healthcare data work partly overlap the audit duties, but the role requires CPC certification and 3+ years of retrospective risk adjustment coding, which she does not have.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.679Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.401Z"
   },
   {
    "id": "pool-greenhouse-oscar-8380019",
@@ -10221,7 +10411,7 @@
     "why": "This is a licensed clinical behavioral health role requiring Spanish fluency and an LCSW/LMFT-type license in TX or FL. The candidate's data and IT background does not match any of these requirements.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.695Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.432Z"
   },
   {
    "id": "pool-greenhouse-oscar-8407504",
@@ -10261,7 +10451,7 @@
     "why": "Strong SQL, Python, AI-tool building and HIPAA exposure, but the role centers on audit methodology, control testing and audit project leadership, which the profile doesn't show; BigQuery, Looker and GCP are also missing.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.689Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.425Z"
   },
   {
    "id": "pool-greenhouse-oscar-8484150",
@@ -10489,7 +10679,7 @@
     "why": "Matches only the bonus point of building dashboards for operational teams; the role is a senior product design position needing 6+ years of UX and design-system portfolio work, which the candidate lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.714Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.496Z"
   },
   {
    "id": "pool-greenhouse-oscar-8431772",
@@ -10543,7 +10733,7 @@
     "why": "Her Python and automation work is a real match, but the internship requires current enrollment in a degree program with a 2027–2028 graduation, and she has no stated Java, C++, Go, or HTML5/JavaScript experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.735Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.517Z"
   },
   {
    "id": "pool-greenhouse-oscar-8484122",
@@ -10640,7 +10830,7 @@
     "why": "This is an organizational development and people-leadership role in HR-adjacent work, a different field from her data, BI, and engineering background; her only overlap is AI tooling and some change or enablement experience, with no org desi",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.800Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.636Z"
   },
   {
    "id": "pool-greenhouse-renttherunway-8411135",
@@ -10776,7 +10966,7 @@
     "why": "Her RAG chatbot and vector-search work is a real AI-adjacent strength, but the role requires hands-on computer vision and vision-language model training, which her profile doesn't show.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.909Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.779Z"
   },
   {
    "id": "pool-greenhouse-samsara-8152921",
@@ -10916,7 +11106,7 @@
     "why": "Her Python, REST API, and explaining-to-non-technical-stakeholders experience partly overlap, but this is a field sales role needing hardware, CAN bus, and TOLA residency, which she lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.901Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.776Z"
   },
   {
    "id": "pool-greenhouse-samsara-8429945",
@@ -10996,7 +11186,7 @@
     "why": "This is a sales management role requiring quota-carrying leadership and sales pipeline experience, which is a different field from the candidate's data analytics and engineering background.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.899Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.815Z"
   },
   {
    "id": "pool-greenhouse-samsara-8456509",
@@ -11016,7 +11206,7 @@
     "why": "Her AI tool-building, SQL/APIs, and cross-team documentation match parts of the role, but it requires 8+ years of sales ops or partner program experience and partner portal work, which she lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.907Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.775Z"
   },
   {
    "id": "pool-greenhouse-samsara-8498830",
@@ -11176,7 +11366,7 @@
     "why": "This is a senior supply chain and NPI planning leadership role needing 10+ years and managing teams, far from the candidate's data analyst and engineering background with 4-5 years and no people management.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.902Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.819Z"
   },
   {
    "id": "pool-greenhouse-samsara-7996946",
@@ -11236,7 +11426,7 @@
     "why": "Her Power BI dashboards and AI workflow automation match the posting's automation goals, but she has no supply chain, NPI, hardware, or sourcing experience, which are core requirements.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.957Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.834Z"
   },
   {
    "id": "pool-greenhouse-samsara-8412267",
@@ -11256,7 +11446,7 @@
     "why": "Strong on SQL, Power BI, REST APIs and Python, but the role centers on B2B integration architecture and AWS/Azure/GCP work, which the profile doesn't show at that depth.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.963Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.848Z"
   },
   {
    "id": "pool-greenhouse-samsara-8474444",
@@ -11277,6 +11467,46 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-19T17:09:46.886Z"
+  },
+  {
+   "id": "pool-greenhouse-samsara-8507530",
+   "sourceId": "pool-greenhouse-samsara",
+   "title": "Specialist Seller, Smart Trailers (Enterprise Core)",
+   "location": "Remote - US",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8507530?gh_jid=8507530",
+   "postedAt": "2026-12-21T17:40:08-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 222400,
+   "salaryMax": 278000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:20.833Z",
+   "match": {
+    "score": 1,
+    "why": "This is an enterprise hardware-plus-software quota-carrying sales role requiring 3+ years of full-cycle SaaS sales and $250K+ ARR deals; the candidate is a data analyst and engineer with no sales track record, so it is a different field.",
+    "p": "2f29e710"
+   }
+  },
+  {
+   "id": "pool-greenhouse-samsara-8507532",
+   "sourceId": "pool-greenhouse-samsara",
+   "title": "Specialist Seller, Smart Trailers (Enterprise Select+)",
+   "location": "Remote - US",
+   "remote": true,
+   "url": "https://www.samsara.com/company/careers/roles/8507532?gh_jid=8507532",
+   "postedAt": "2026-12-21T17:49:16-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 350000,
+   "salaryMax": 350000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:20.900Z",
+   "match": {
+    "score": 1,
+    "why": "This is a enterprise sales role requiring 5+ years of complex full-cycle selling and quota track record, which is a different field from the candidate's data analyst and engineering background. The candidate has no sales experience.",
+    "p": "2f29e710"
+   }
   },
   {
    "id": "pool-greenhouse-samsara-8384752",
@@ -11356,7 +11586,7 @@
     "why": "Strong matches in AI tooling, SQL/APIs, and cross-functional requirements, but the role requires 8+ years of sales ops or program management and partner portal experience, which the candidate lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.976Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.875Z"
   },
   {
    "id": "pool-greenhouse-samsara-8435201",
@@ -11396,7 +11626,7 @@
     "why": "This is an applied ML scientist role needing vision-language model and computer vision experience, which the candidate's data analytics and BI background does not cover; the candidate has no CV or VLM work and this is a staff-level research",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:24.969Z"
+   "salaryCheckedAt": "2026-12-22T19:24:20.889Z"
   },
   {
    "id": "pool-greenhouse-samsara-8486458",
@@ -11467,7 +11697,7 @@
     "why": "This is a hospitality floor role (busser at a private club) in a different field from the candidate's data, BI, and IT analytics background, with no overlapping skills required.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.095Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.124Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5009117101",
@@ -11484,7 +11714,7 @@
     "why": "A restaurant busser role with physical duties and no tech or data work; the candidate's Oracle, Power BI and analytics background has no match here.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.112Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.125Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5078427101",
@@ -11501,7 +11731,7 @@
     "why": "This is a hospitality front-desk host role requiring 3+ years of reception experience, OpenTable, and physical duties; it falls outside the candidate's data and analytics field entirely.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.105Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.126Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5079008101",
@@ -11521,7 +11751,7 @@
     "why": "This is a learning and DEIB leadership role in hospitality, requiring instructional design, program building, and people-development experience the candidate's data, reporting, and IT automation background does not cover.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.114Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.131Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5057453101",
@@ -11609,7 +11839,7 @@
     "why": "This is a hospitality food-and-beverage purchasing role, a different field from the candidate's data analyst and engineering background; the only overlap is vendor and cost work, with no data or analytics requirements.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.102Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.130Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5073916101",
@@ -11643,7 +11873,27 @@
     "why": "This is a restaurant food runner role, a different field from the candidate's data, BI, and Oracle analytics background, with no data or technical duties in the posting.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.152Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.231Z"
+  },
+  {
+   "id": "pool-greenhouse-sohohouseco-5087309101",
+   "sourceId": "pool-greenhouse-sohohouseco",
+   "title": "Senior Project Manager - Soho House Flatiron, New York",
+   "location": "New York Support Office, 55 Water Street, Brooklyn, NY 11201",
+   "remote": false,
+   "url": "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5087309101",
+   "postedAt": "2026-12-22T10:43:31-05:00",
+   "firstSeen": "2026-12-22T19:24:05.221Z",
+   "active": true,
+   "salaryMin": 100000,
+   "salaryMax": 120000,
+   "salarySource": "feed",
+   "salaryCheckedAt": "2026-12-22T19:24:21.190Z",
+   "match": {
+    "score": 1,
+    "why": "This is a construction project management role requiring 8+ years of construction, historic renovation, and NYC building code experience, which the candidate, a data analyst with no construction background, lacks entirely.",
+    "p": "2f29e710"
+   }
   },
   {
    "id": "pool-greenhouse-sohohouseco-5044101101",
@@ -11660,7 +11910,7 @@
     "why": "This is a restaurant server captain role, a different field from the candidate's data analytics and engineering background; her only overlap is general POS and customer-facing familiarity, not the work itself.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.170Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.224Z"
   },
   {
    "id": "pool-lever-sonatype-00951e07-ea57-44c0-93f3-76956c469ad3",
@@ -12120,7 +12370,7 @@
     "why": "This is a video editing role requiring Premiere Pro and direct-response ad portfolios, while the candidate's background is data analytics, BI, and Oracle engineering with no video editing skills listed.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.767Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.865Z"
   },
   {
    "id": "pool-greenhouse-thrivemarket-4535598009",
@@ -12180,7 +12430,7 @@
     "why": "Strength: REST API and Python automation experience. Biggest gap: the role requires principal-level React and front-end web engineering, and the candidate's background is data analytics and BI with no web front-end work.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.768Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.867Z"
   },
   {
    "id": "pool-greenhouse-thrivemarket-4503450009",
@@ -12191,13 +12441,14 @@
    "url": "https://thrivemarketjobs.com/job_posting.html?id=4503450009&gh_jid=4503450009",
    "postedAt": "2026-11-25T15:06:18-05:00",
    "firstSeen": "2026-11-25T21:45:36.479Z",
-   "active": true,
+   "active": false,
    "match": {
     "score": 1,
     "why": "This is a performance creative and copywriting role for DTC marketing, a different field from the candidate's data analyst and engineering background, with no portfolio or Meta/TikTok creative experience to match.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-18T17:44:21.070Z"
+   "salaryCheckedAt": "2026-12-18T17:44:21.070Z",
+   "closedAt": "2026-12-22T19:24:05.221Z"
   },
   {
    "id": "pool-greenhouse-via-8973934002",
@@ -12209,12 +12460,15 @@
    "postedAt": "2026-12-07T03:59:18-05:00",
    "firstSeen": "2026-12-08T02:09:52.464Z",
    "active": true,
+   "salaryMin": 80000,
+   "salaryMax": 120000,
+   "salarySource": "description",
    "match": {
     "score": 2,
     "why": "Her Python, API, and troubleshooting work is a partial match, but the role centers on on-site vehicle hardware installation, 12V/24V wiring, and 50-75% travel, which she has no background in.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.834Z"
+   "salaryCheckedAt": "2026-12-22T19:24:22.006Z"
   },
   {
    "id": "pool-greenhouse-via-8969463002",
@@ -12234,7 +12488,7 @@
     "why": "This is a quota-carrying B2B enterprise sales role requiring a closing track record, while the candidate is a data analyst and engineer with no sales experience, making it a different field.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.841Z"
+   "salaryCheckedAt": "2026-12-22T19:24:21.986Z"
   },
   {
    "id": "pool-greenhouse-via-8987234002",
@@ -12406,7 +12660,7 @@
   {
    "id": "pool-greenhouse-zocdoc-8502263",
    "sourceId": "pool-greenhouse-zocdoc",
-   "title": "Account Executive, Growth",
+   "title": "Account Executive, SMB",
    "location": "New York, NY",
    "remote": false,
    "url": "https://job-boards.greenhouse.io/zocdoc/jobs/8502263",
@@ -12416,12 +12670,12 @@
    "salaryMin": 76500,
    "salaryMax": 103500,
    "salarySource": "feed",
-   "salaryCheckedAt": "2026-12-21T21:53:27.373Z",
    "match": {
     "score": 1,
     "why": "Quota-carrying sales role requiring 4-5 years of closing experience; the candidate's strength is client-facing data work, but she has no sales background and this is a different field.",
     "p": "2f29e710"
-   }
+   },
+   "salaryCheckedAt": "2026-12-21T21:53:27.373Z"
   },
   {
    "id": "pool-greenhouse-zocdoc-8414098",
@@ -12681,7 +12935,7 @@
     "why": "Strength: Python, REST APIs and AI-tool building overlap. Biggest gaps: it asks for 10+ years at staff level, and C#/.NET, React and AWS are not in the profile.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.951Z"
+   "salaryCheckedAt": "2026-12-22T19:24:22.178Z"
   },
   {
    "id": "pool-greenhouse-zocdoc-8434998",
@@ -12778,7 +13032,7 @@
     "why": "Her strength is production AI work: a RAG chatbot used by 200+ staff and REST API and Python automation. The biggest gaps are the 7+ years and staff-level backend requirement, plus no stated TypeScript or AWS experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-15T10:07:25.977Z"
+   "salaryCheckedAt": "2026-12-22T19:24:22.183Z"
   },
   {
    "id": "pool-greenhouse-zocdoc-8415008",
