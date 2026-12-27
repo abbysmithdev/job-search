@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:42:20.474Z",
+ "generatedAt": "2026-12-27T18:06:16.730Z",
  "sources": [
   {
    "id": "duolingo",
@@ -9,7 +9,7 @@
    "url": "https://careers.duolingo.com/",
    "color": "#58A700",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 6
   },
@@ -21,7 +21,7 @@
    "url": "https://www.playlist.com/careers",
    "color": "#0A7EA4",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -34,7 +34,7 @@
    "url": "https://jobs.ashbyhq.com/watershed",
    "color": "#1B5E8C",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -47,7 +47,7 @@
    "color": "#B8860B",
    "fg": "#FFFFFF",
    "note": "Workday feed, untested until the first run",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 429 from rockymountain.wd1.myworkdayjobs.com",
    "count": 2
@@ -61,7 +61,7 @@
    "color": "#E8590C",
    "fg": "#FFFFFF",
    "note": "Jobs are on separate search pages with no public feed found",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -74,7 +74,7 @@
    "color": "#2B2B2B",
    "fg": "#FFFFFF",
    "note": "No feed found yet. Try scripts/probe.mjs to look for one",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -87,7 +87,7 @@
    "color": "#E85B46",
    "fg": "#FFFFFF",
    "note": "Roles load by script, no feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -100,7 +100,7 @@
    "color": "#111111",
    "fg": "#FFFFFF",
    "note": "No feed found yet",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 29
   },
@@ -113,7 +113,7 @@
    "color": "#C9A100",
    "fg": "#111111",
    "note": "No feed found yet. Try scripts/probe.mjs",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -126,7 +126,7 @@
    "color": "#2E7D32",
    "fg": "#FFFFFF",
    "note": "Phenom careers site with no public feed found. Link only.",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -139,7 +139,7 @@
    "fg": "#FFFFFF",
    "note": "Hiring runs through TriNet Hire. No public feed, and no openings at last check.",
    "url": "https://app.trinethire.com/companies/33617-green-river-data-group-inc/jobs",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -152,7 +152,7 @@
    "color": "#6D4AFF",
    "fg": "#FFFFFF",
    "note": "Tech job board for New York. No public feed, so search it directly",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -165,7 +165,7 @@
    "color": "#D6336C",
    "fg": "#FFFFFF",
    "note": "Startup job board. No public feed, so search it directly",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -178,7 +178,7 @@
    "color": "#2F9E44",
    "fg": "#FFFFFF",
    "note": "Mission-driven tech jobs. No public feed, so search it directly",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "link",
    "count": 0
   },
@@ -190,7 +190,7 @@
    "url": "https://www.sustainablebusiness.com/greendreamjobs/jobs/",
    "color": "#2E7D5B",
    "fg": "#FFFFFF",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -204,7 +204,7 @@
    "color": "#2d3d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 2
   },
@@ -218,7 +218,7 @@
    "color": "#64762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -232,7 +232,7 @@
    "color": "#762d32",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -246,7 +246,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -260,7 +260,7 @@
    "color": "#2d762e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 19
   },
@@ -274,7 +274,7 @@
    "color": "#2d3876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 2
   },
@@ -288,7 +288,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -302,7 +302,7 @@
    "color": "#352d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -316,7 +316,7 @@
    "color": "#2d3576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -330,7 +330,7 @@
    "color": "#2d7650",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 4
   },
@@ -344,7 +344,7 @@
    "color": "#76742d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -358,7 +358,7 @@
    "color": "#702d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 20
   },
@@ -372,7 +372,7 @@
    "color": "#762d2e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -386,7 +386,7 @@
    "color": "#762d6e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -400,7 +400,7 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -414,7 +414,7 @@
    "color": "#76332d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 2
   },
@@ -428,7 +428,7 @@
    "color": "#2d7669",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -442,7 +442,7 @@
    "color": "#76382d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -456,7 +456,7 @@
    "color": "#2d3276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 4
   },
@@ -470,7 +470,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -484,7 +484,7 @@
    "color": "#762d54",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 4
   },
@@ -498,7 +498,7 @@
    "color": "#432d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -512,7 +512,7 @@
    "color": "#766d2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -526,7 +526,7 @@
    "color": "#712d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -540,7 +540,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -554,7 +554,7 @@
    "color": "#2d763e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -568,7 +568,7 @@
    "color": "#762d5b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -582,7 +582,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 18
   },
@@ -596,7 +596,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 8
   },
@@ -610,7 +610,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -624,7 +624,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -638,7 +638,7 @@
    "color": "#3d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 4
   },
@@ -652,7 +652,7 @@
    "color": "#69762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -666,7 +666,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -680,7 +680,7 @@
    "color": "#2d763e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -694,7 +694,7 @@
    "color": "#60762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -708,7 +708,7 @@
    "color": "#76552d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -722,7 +722,7 @@
    "color": "#2d5976",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -736,7 +736,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 6
   },
@@ -750,7 +750,7 @@
    "color": "#762d60",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -764,7 +764,7 @@
    "color": "#2d7659",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -778,7 +778,7 @@
    "color": "#2d7645",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -792,7 +792,7 @@
    "color": "#2d7649",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -806,7 +806,7 @@
    "color": "#5b2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 2
   },
@@ -820,7 +820,7 @@
    "color": "#76712d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -834,7 +834,7 @@
    "color": "#442d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -848,7 +848,7 @@
    "color": "#763c2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -862,7 +862,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from api.ashbyhq.com",
    "count": 0
@@ -877,7 +877,7 @@
    "color": "#402d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -891,7 +891,7 @@
    "color": "#2d7638",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -905,7 +905,7 @@
    "color": "#2d766d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -919,7 +919,7 @@
    "color": "#762d3e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -933,7 +933,7 @@
    "color": "#2d764d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -947,7 +947,7 @@
    "color": "#766f2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -961,7 +961,7 @@
    "color": "#2d7673",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -975,7 +975,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -989,7 +989,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1003,7 +1003,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1017,7 +1017,7 @@
    "color": "#2d6276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1031,7 +1031,7 @@
    "color": "#762d62",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1045,7 +1045,7 @@
    "color": "#3e762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1060,7 +1060,7 @@
    "color": "#602d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1074,7 +1074,7 @@
    "color": "#2d4576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1088,7 +1088,7 @@
    "color": "#2d7658",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1102,7 +1102,7 @@
    "color": "#342d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1116,7 +1116,7 @@
    "color": "#35762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1130,7 +1130,7 @@
    "color": "#762d6b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1144,7 +1144,7 @@
    "color": "#2d7644",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1158,7 +1158,7 @@
    "color": "#762d59",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1172,7 +1172,7 @@
    "color": "#3a2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1186,7 +1186,7 @@
    "color": "#2d7664",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1200,7 +1200,7 @@
    "color": "#2d5376",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1214,7 +1214,7 @@
    "color": "#3d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1228,7 +1228,7 @@
    "color": "#2d6276",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 7
   },
@@ -1242,7 +1242,7 @@
    "color": "#38762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1256,7 +1256,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 8
   },
@@ -1270,7 +1270,7 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1284,7 +1284,7 @@
    "color": "#762d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 2
   },
@@ -1298,7 +1298,7 @@
    "color": "#2d3176",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 1
@@ -1313,7 +1313,7 @@
    "color": "#2d7671",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1327,7 +1327,7 @@
    "color": "#2e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1341,7 +1341,7 @@
    "color": "#762d44",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1355,7 +1355,7 @@
    "color": "#742d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -1369,7 +1369,7 @@
    "color": "#2d5576",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1383,7 +1383,7 @@
    "color": "#764f2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1397,7 +1397,7 @@
    "color": "#762d3c",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 1
   },
@@ -1411,7 +1411,7 @@
    "color": "#762d4e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1425,7 +1425,7 @@
    "color": "#2d5f76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -1439,7 +1439,7 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 45
   },
@@ -1453,7 +1453,7 @@
    "color": "#2d764b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1468,7 +1468,7 @@
    "color": "#2d5a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1482,7 +1482,7 @@
    "color": "#55762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 18
   },
@@ -1496,7 +1496,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 19
   },
@@ -1510,7 +1510,7 @@
    "color": "#2d763a",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1524,7 +1524,7 @@
    "color": "#76642d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1538,7 +1538,7 @@
    "color": "#762d4e",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1552,7 +1552,7 @@
    "color": "#5d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 18
   },
@@ -1566,7 +1566,7 @@
    "color": "#372d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 23
   },
@@ -1580,7 +1580,7 @@
    "color": "#4e2d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 8
   },
@@ -1594,7 +1594,7 @@
    "color": "#6d762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 26
   },
@@ -1608,7 +1608,7 @@
    "color": "#322d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -1622,7 +1622,7 @@
    "color": "#76762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 29
   },
@@ -1636,7 +1636,7 @@
    "color": "#76482d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1650,9 +1650,9 @@
    "color": "#58762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
-   "count": 12
+   "count": 11
   },
   {
    "id": "pool-lever-sonatype",
@@ -1664,7 +1664,7 @@
    "color": "#552d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 3
   },
@@ -1678,7 +1678,7 @@
    "color": "#2d7642",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "error",
    "error": "HTTP 404 from boards-api.greenhouse.io",
    "count": 0
@@ -1693,7 +1693,7 @@
    "color": "#76312d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1707,7 +1707,7 @@
    "color": "#2d6876",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1721,7 +1721,7 @@
    "color": "#2d4a76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1735,7 +1735,7 @@
    "color": "#76492d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 12
   },
@@ -1749,7 +1749,7 @@
    "color": "#762d4b",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1763,7 +1763,7 @@
    "color": "#2d5f76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 4
   },
@@ -1777,7 +1777,7 @@
    "color": "#765b2d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 5
   },
@@ -1791,7 +1791,7 @@
    "color": "#39762d",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 8
   },
@@ -1805,7 +1805,7 @@
    "color": "#2d7663",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 0
   },
@@ -1819,7 +1819,7 @@
    "color": "#602d76",
    "fg": "#FFFFFF",
    "note": "Found by company discovery",
-   "lastChecked": "2026-12-26T17:42:20.474Z",
+   "lastChecked": "2026-12-27T18:06:16.730Z",
    "status": "live",
    "count": 20
   }
@@ -4389,7 +4389,7 @@
     "why": "Strong overlap in admin reporting, Power BI and internal tooling, but the role requires 8+ years of product management, which the candidate lacks, along with Mixpanel and Atlassian experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:30.275Z"
+   "salaryCheckedAt": "2026-12-27T18:06:20.410Z"
   },
   {
    "id": "pool-greenhouse-branch-8225846003",
@@ -4406,7 +4406,7 @@
     "why": "Her metrics tracking and compliance-adjacent data work overlap a little, but the role requires 8+ years of product management, which she lacks, plus tax and fintech product experience.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:30.274Z"
+   "salaryCheckedAt": "2026-12-27T18:06:20.421Z"
   },
   {
    "id": "pool-greenhouse-branch-8227814003",
@@ -4781,7 +4781,7 @@
     "why": "Strong match on APIs, SQL, Python, and client-facing data work, but the role wants SaaS/SDK integration and customer-facing solutioning experience the profile doesn't show. Braze platform experience is absent.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:30.423Z"
+   "salaryCheckedAt": "2026-12-27T18:06:20.520Z"
   },
   {
    "id": "pool-greenhouse-braze-8395871",
@@ -5190,26 +5190,6 @@
    "salaryCheckedAt": "2026-12-23T19:03:17.556Z"
   },
   {
-   "id": "pool-greenhouse-celonis-8227050003",
-   "sourceId": "pool-greenhouse-celonis",
-   "title": "Communications Director, North America",
-   "location": "Remote, US, Washington DC",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
-   "postedAt": "2026-12-07T12:03:36-05:00",
-   "firstSeen": "2026-12-08T02:09:52.464Z",
-   "active": true,
-   "salaryMin": 127000,
-   "salaryMax": 149000,
-   "salarySource": "feed",
-   "match": {
-    "score": 1,
-    "why": "This is a corporate and policy communications role requiring 8+ years of PR and media relationships, a different field from the candidate's data analytics and engineering background; she has no communications experience.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-22T19:24:11.156Z"
-  },
-  {
    "id": "pool-greenhouse-celonis-8225264003",
    "sourceId": "pool-greenhouse-celonis",
    "title": "Communications Director, North America",
@@ -5228,6 +5208,26 @@
     "p": "2f29e710"
    },
    "salaryCheckedAt": "2026-12-26T17:42:24.479Z"
+  },
+  {
+   "id": "pool-greenhouse-celonis-8227050003",
+   "sourceId": "pool-greenhouse-celonis",
+   "title": "Communications Director, North America",
+   "location": "Remote, US, Washington DC",
+   "remote": true,
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8227050003?gh_jid=8227050003",
+   "postedAt": "2026-12-07T12:03:36-05:00",
+   "firstSeen": "2026-12-08T02:09:52.464Z",
+   "active": true,
+   "salaryMin": 127000,
+   "salaryMax": 149000,
+   "salarySource": "feed",
+   "match": {
+    "score": 1,
+    "why": "This is a corporate and policy communications role requiring 8+ years of PR and media relationships, a different field from the candidate's data analytics and engineering background; she has no communications experience.",
+    "p": "2f29e710"
+   },
+   "salaryCheckedAt": "2026-12-22T19:24:11.156Z"
   },
   {
    "id": "pool-greenhouse-celonis-8218055003",
@@ -7413,27 +7413,6 @@
    "closedAt": "2026-12-16T05:58:46.084Z"
   },
   {
-   "id": "pool-greenhouse-gitlab-8961167002",
-   "sourceId": "pool-greenhouse-gitlab",
-   "title": "Enterprise Applications Engineer, Zendesk",
-   "location": "Remote, United States",
-   "remote": true,
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8961167002",
-   "postedAt": "2026-11-26T18:18:03-05:00",
-   "firstSeen": "2026-11-27T21:23:10.047Z",
-   "active": false,
-   "salaryMin": 115200,
-   "salaryMax": 194400,
-   "salarySource": "feed",
-   "match": {
-    "score": 2,
-    "why": "Strong REST API, Python automation, and workflow-building experience, but the posting requires an experienced Ruby developer with Zendesk and Linux, none of which the profile states.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-13T04:34:18.499Z",
-   "closedAt": "2026-12-15T10:07:11.497Z"
-  },
-  {
    "id": "pool-greenhouse-gitlab-8965167002",
    "sourceId": "pool-greenhouse-gitlab",
    "title": "Strategic Account Executive, Financial Services - US West ",
@@ -8668,7 +8647,7 @@
     "why": "This is a mobile Android/iOS engineering role requiring 6+ years of Kotlin and Jetpack Compose, and the candidate has no mobile development experience. Her data, SQL and BI work is a different field.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:35.608Z"
+   "salaryCheckedAt": "2026-12-27T18:06:28.460Z"
   },
   {
    "id": "pool-greenhouse-life360-8986971002",
@@ -9317,7 +9296,7 @@
     "why": "This is a senior infrastructure engineering management role requiring 8+ years of cloud, Kubernetes, and Terraform experience and people management, far beyond the candidate's data analyst background and roughly 4-5 years in tech.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.097Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.055Z"
   },
   {
    "id": "pool-greenhouse-mavenclinic-8973344002",
@@ -9337,7 +9316,7 @@
     "why": "Strength: healthcare data work and shipped AI tooling. Biggest gap: the role requires 5+ years of product management, which the profile does not show.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.099Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.045Z"
   },
   {
    "id": "pool-greenhouse-mavenclinic-8974297002",
@@ -9845,7 +9824,7 @@
     "why": "Strong SQL and cross-functional work at Oracle Health, but the role requires 6+ years of product management and prioritization experience, which the profile does not show; that is a major gap.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.274Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.153Z"
   },
   {
    "id": "pool-greenhouse-oscar-8303530",
@@ -10117,7 +10096,7 @@
     "why": "Strength: she has built AI-assisted internal tools and Power BI reporting. Biggest gap: the role requires 10+ years of finance or finance-adjacent leadership and financial modeling, and she has none stated.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.505Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.333Z"
   },
   {
    "id": "pool-greenhouse-samsara-8439709",
@@ -10137,7 +10116,7 @@
     "why": "Strength: she has client-facing delivery and stakeholder work, plus a bachelor's degree. Biggest gap: the role is pre-sales services scoping and SOW writing for executives, with 7+ years required, and her profile shows none of that.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.520Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.318Z"
   },
   {
    "id": "pool-greenhouse-samsara-8476334",
@@ -10726,23 +10705,6 @@
    "salaryCheckedAt": "2026-12-25T18:46:15.666Z"
   },
   {
-   "id": "pool-greenhouse-sohohouseco-5042863101",
-   "sourceId": "pool-greenhouse-sohohouseco",
-   "title": "Host - Cecconi's Dumbo",
-   "location": "Cecconi's Dumbo, 55 Water St, Brooklyn, NY 11201",
-   "remote": false,
-   "url": "https://job-boards.eu.greenhouse.io/sohohouseco/jobs/5042863101",
-   "postedAt": "2026-11-26T14:02:32-05:00",
-   "firstSeen": "2026-11-26T21:38:46.824Z",
-   "active": true,
-   "match": {
-    "score": 1,
-    "why": "This is a restaurant host role in hospitality, a different field from the candidate's data analyst and engineering background, with no meaningful overlap in required skills.",
-    "p": "2f29e710"
-   },
-   "salaryCheckedAt": "2026-12-26T17:42:36.449Z"
-  },
-  {
    "id": "pool-greenhouse-sohohouseco-5048835101",
    "sourceId": "pool-greenhouse-sohohouseco",
    "title": "Line Cook II - Soho House New York",
@@ -10757,7 +10719,7 @@
     "why": "This is a professional line cook role in a different field from the candidate's data, BI, and engineering background, with no transferable required skills.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:36.798Z"
+   "salaryCheckedAt": "2026-12-27T18:06:29.466Z"
   },
   {
    "id": "pool-greenhouse-sohohouseco-5057276101",
@@ -11310,7 +11272,7 @@
     "why": "Strongest overlap is data analysis and Excel-style work, but the role needs CPG product development, supplier management, and supplement regulatory experience, which the profile lacks.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:37.416Z"
+   "salaryCheckedAt": "2026-12-27T18:06:30.265Z"
   },
   {
    "id": "pool-greenhouse-thrivemarket-4535611009",
@@ -11330,7 +11292,7 @@
     "why": "Strong Excel-adjacent analytics and cross-team project coordination, but no sourcing, negotiation, RFP, or CPG/owned-brand experience, which the role requires.",
     "p": "2f29e710"
    },
-   "salaryCheckedAt": "2026-12-20T17:22:37.419Z"
+   "salaryCheckedAt": "2026-12-27T18:06:30.193Z"
   },
   {
    "id": "pool-greenhouse-thrivemarket-4539519009",
